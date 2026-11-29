@@ -1,11 +1,10 @@
-{"fetchedAt":"2026-11-28T18:16:20.421Z","source":"Flipp","regions":{
+{"fetchedAt":"2026-11-29T18:43:34.405Z","source":"Flipp","regions":{
  "montreal": {
   "label": "Montréal",
   "postal": "H2X",
   "flyers": [
    "8232176",
    "8232905",
-   "8235710",
    "8249295",
    "8213243",
    "8233556",
@@ -38,7 +37,6 @@
   "flyers": [
    "8232176",
    "8232905",
-   "8235710",
    "8249295",
    "8213243",
    "8233556",
@@ -71,7 +69,6 @@
   "flyers": [
    "8232176",
    "8232905",
-   "8235710",
    "8249295",
    "8213243",
    "8233556",
@@ -3454,15 +3451,6 @@
 {"id":"1055751691","name":"COLLECTION OU BOÎTE EN DIAMANT FERRERO ROCHER | FERRERO ROCHER COLLECTION OR DIAMOND BOX, 213-375 G","brand":"Ferrero Rocher","price":15,"img":"https://f.wishabi.net/page_items/441297314/1795318533/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-02T23:59:59-05:00"},
 {"id":"1055751664","name":"TARTINADE DE FROMAGE CHEEZ WHIZ, 450 G","brand":"Cheez Whiz","price":7.49,"img":"https://f.wishabi.net/page_items/441359755/1795318545/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-02T23:59:59-05:00"},
 {"id":"1055751579","name":"SANDWICH DE POULET CROUSTILLANT CROUSTILLANT ORIGINAL, MIEL PIQUANT OU PIQUANT | CRISPY CHICKEN SANDWICH ORIGINAL, HOT HONEY OR NASHVILLE HOT, 350-450 G","price":6,"img":"https://f.wishabi.net/page_items/441297209/1795318543/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-02T23:59:59-05:00"}
-]},
-"8235710":{"head":{"id":"8235710","store":"pa","merchant":"Supermarche PA","name":"Weekly Flyer","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries,Black Friday"},"items":[
-{"id":"1055673230","name":"LINGUINI À L'ENCRE OU PÂTES RUSTICHELLA D'ABRUZZO | Pasta or Squid Ink Linguini","desc":"500g RÉGULIÈRE","price":3.99,"img":"https://f.wishabi.net/page_items/441311803/1795236425/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1},
-{"id":"1055673233","name":"À L'ENCRE LINGUINI À L'ENCRE OU PÂTES RUSTICHELLA D'ABRUZZO | Pasta or Squid Ink Linguini","desc":"500g","price":5.99,"img":"https://f.wishabi.net/page_items/441333193/1795236429/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1},
-{"id":"1055673232","name":"HUILE D'OLIVE VIERGE À LA TRUFFE BLANCHE OU NOIRE ACETAIA REALE","desc":"100ml","price":10.99,"img":"https://f.wishabi.net/page_items/441311805/1795236428/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1},
-{"id":"1055673228","name":"FILET MIGNON DE BOEUF FRAIS | Fresh Beef Tenderloin","desc":"44.07/Kg","price":19.99,"post":"/lb","img":"https://f.wishabi.net/page_items/441311801/1795236421/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1},
-{"id":"1055673226","name":"FROMAGE PARMESAN GRAN REGALE | Cheese","desc":"1Kg ESTONIE","price":16.99,"img":"https://f.wishabi.net/page_items/441311799/1795236418/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1},
-{"id":"1055673227","name":"CREVETTES DÉCORTIQUÉES ET DÉVEINÉES | Peeled and Deveined Shrimps","desc":"8/12 SAC DE 1LB","price":9.99,"img":"https://f.wishabi.net/page_items/441311800/1795236420/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1},
-{"id":"1055673229","name":"CHAMPIGNONS PORTOBELLO | Portobello Mushrooms","desc":"8.80/kg","price":3.99,"post":"/lb","img":"https://f.wishabi.net/page_items/441311802/1795236423/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-11-28T23:59:59-05:00","food":1,"d":1}
 ]},
 "8236387":{"head":{"id":"8236387","store":"metro","merchant":"Metro","name":"quand c'est simple c'est encore mmmeilleur","from":"2026-11-26T00:00:00-05:00","to":"2026-12-02T23:59:59-05:00","cats":"All Flyers,Groceries"},"items":[
 {"id":"1055816238","name":"MEAT PIE STYLE MEATBALLS","price":2.39,"img":"https://f.wishabi.net/page_items/441372074/1795453422/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-02T23:59:59-05:00"},
