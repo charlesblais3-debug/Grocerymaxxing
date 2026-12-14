@@ -1,4 +1,4 @@
-# Last data run — 2026-12-13 02:02 UTC (schedule)
+# Last data run — 2026-12-14 01:56 UTC (schedule)
     flyer listing keys: id,flyer_run_id,flyer_type_id,valid_from,valid_to,available_from,available_to,premium,width,height,priority,analytics_payload,name,merchant,merchant_id,path,categories,resolutions,postal_code,locale,language,relationship,resolutions_csv,categories_csv,thumbnail_url,thumbnail_hashed_key,updated_at,web_indexed,seed,featured_items,is_store_select,merchant_logo,timezone
     flyer item sample: {"id":1059119930,"flyer_id":8259948,"name":"BARILLET ROTATIF AVEC FLÉCHETTES NERF N SERIES AGILITY | DART REVOLVING DRUM","display_type":1,"brand":null,"left":33153.78,"bottom":-1256.63,"right":34173.97,"top":-370.3,"cutout_image_url":"http://f.wishabi.net/page_items/442736686/1796434676/extra_large.jpg","valid_from":"2026-12-10T00:00:00-05:00","valid_to":"2026-12-16T23:59:59-05:00","page_destination":null,"discount":null,"available_to":"2026-12-16T23:59:59-05:00","video_url":null,"price":"10.0","print_id":"21595547_EA","short_name":null,"text_areas":[]}
 ## Flyers
