@@ -1,6 +1,5 @@
 {
  "weeks": {
-  "2026-10-29": [],
   "2026-11-05": [
    [
     "adonis",
@@ -39129,6 +39128,211 @@
     1
    ]
   ],
+  "2026-12-16": [
+   [
+    "mayrand",
+    "beef_ground",
+    0.011001,
+    0.014862,
+    1
+   ],
+   [
+    "mayrand",
+    "beef_steak~filet_mignon",
+    0.034149,
+    0.046784,
+    1
+   ],
+   [
+    "mayrand",
+    "brie",
+    0.026633,
+    0.039976,
+    1
+   ],
+   [
+    "mayrand",
+    "carrot",
+    0.005485,
+    0,
+    1
+   ],
+   [
+    "mayrand",
+    "chips",
+    0.010565,
+    0.014094,
+    1
+   ],
+   [
+    "mayrand",
+    "cream_35",
+    0.00649,
+    0.007989,
+    1
+   ],
+   [
+    "mayrand",
+    "croutons",
+    0.005686,
+    0.007972,
+    1
+   ],
+   [
+    "mayrand",
+    "egg",
+    0.008,
+    0,
+    1
+   ],
+   [
+    "mayrand",
+    "ice_cream",
+    0.004991,
+    0.005899,
+    1
+   ],
+   [
+    "mayrand",
+    "kiwi",
+    0.00665,
+    0.009982,
+    1
+   ],
+   [
+    "mayrand",
+    "kiwi",
+    0.007264,
+    0.011811,
+    1
+   ],
+   [
+    "mayrand",
+    "kiwi",
+    0.039867,
+    0.079854,
+    1
+   ],
+   [
+    "mayrand",
+    "mascarpone",
+    0.01798,
+    0.029973,
+    1
+   ],
+   [
+    "mayrand",
+    "mascarpone",
+    0.041583,
+    0.054099,
+    1
+   ],
+   [
+    "mayrand",
+    "pie_crust~pate_feuilletee",
+    0.00699,
+    0.00959,
+    1
+   ],
+   [
+    "mayrand",
+    "pie_crust~pate_feuilletee",
+    0.010551,
+    0.014518,
+    1
+   ],
+   [
+    "mayrand",
+    "pineapple",
+    0.001993,
+    0.003992,
+    1
+   ],
+   [
+    "mayrand",
+    "pineapple",
+    0.00665,
+    0.009982,
+    1
+   ],
+   [
+    "mayrand",
+    "pineapple",
+    0.007264,
+    0.011811,
+    1
+   ],
+   [
+    "mayrand",
+    "raspberry~mure",
+    0.007709,
+    0,
+    1
+   ],
+   [
+    "mayrand",
+    "raspberry~mure",
+    0.011765,
+    0.014683,
+    1
+   ],
+   [
+    "mayrand",
+    "ricotta~ricotta",
+    0.010505,
+    0.013667,
+    1
+   ],
+   [
+    "mayrand",
+    "salmon",
+    0.023126,
+    0.032122,
+    1
+   ],
+   [
+    "mayrand",
+    "scallop",
+    0.014653,
+    0.01732,
+    1
+   ],
+   [
+    "mayrand",
+    "shrimp",
+    0.01757,
+    0.022859,
+    1
+   ],
+   [
+    "mayrand",
+    "shrimp",
+    0.03086,
+    0.037464,
+    1
+   ],
+   [
+    "mayrand",
+    "tuna_can",
+    0.019819,
+    0.028321,
+    1
+   ],
+   [
+    "mayrand",
+    "veg_oil",
+    0.003257,
+    0.005068,
+    1
+   ],
+   [
+    "mayrand",
+    "wine~biere",
+    0.005864,
+    0.007037,
+    1
+   ]
+  ],
   "2026-12-17": [
    [
     "adonis",
@@ -39173,10 +39377,24 @@
     1
    ],
    [
+    "walmart",
+    "apple",
+    0.004365,
+    0,
+    1
+   ],
+   [
     "richelieu",
     "asparagus",
     0.018431,
     0.021509,
+    1
+   ],
+   [
+    "walmart",
+    "asparagus",
+    0.014286,
+    0,
     1
    ],
    [
@@ -39247,6 +39465,13 @@
     "bacon",
     0.01064,
     0.021312,
+    1
+   ],
+   [
+    "walmart",
+    "bacon",
+    0.010587,
+    0,
     1
    ],
    [
@@ -39656,6 +39881,20 @@
     1
    ],
    [
+    "walmart",
+    "bread",
+    0.007434,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "bread",
+    0.008844,
+    0,
+    1
+   ],
+   [
     "bonichoix",
     "brie",
     0.039971,
@@ -39845,6 +40084,13 @@
     1
    ],
    [
+    "walmart",
+    "buns",
+    0.009925,
+    0,
+    1
+   ],
+   [
     "adonis",
     "butter",
     0.01996,
@@ -39904,6 +40150,13 @@
     "superc",
     "butter",
     0.010463,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "butter",
+    0.010947,
     0,
     1
    ],
@@ -40013,6 +40266,13 @@
     1
    ],
    [
+    "walmart",
+    "carrot",
+    0.001794,
+    0,
+    1
+   ],
+   [
     "adonis",
     "cauliflower",
     0.007488,
@@ -40048,6 +40308,13 @@
     0
    ],
    [
+    "walmart",
+    "cauliflower",
+    0.0047,
+    0,
+    1
+   ],
+   [
     "adonis",
     "celery",
     0.00598,
@@ -40065,6 +40332,13 @@
     "superc",
     "celery",
     0.00598,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "celery",
+    0.001794,
     0,
     1
    ],
@@ -40100,6 +40374,13 @@
     "superc",
     "cheddar",
     0.023787,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cheddar",
+    0.02517,
     0,
     1
    ],
@@ -40230,6 +40511,13 @@
     1
    ],
    [
+    "walmart",
+    "chicken_drumstick",
+    0.005974,
+    0,
+    1
+   ],
+   [
     "adonis",
     "chicken_thigh",
     0.017615,
@@ -40276,6 +40564,13 @@
     "chicken_wing",
     0.015369,
     0.018443,
+    1
+   ],
+   [
+    "walmart",
+    "chicken_wing",
+    0.012478,
+    0,
     1
    ],
    [
@@ -40353,6 +40648,27 @@
     "chips",
     0.013447,
     0.024218,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.012215,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.014179,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.016894,
+    0,
     1
    ],
    [
@@ -40468,6 +40784,27 @@
     1
    ],
    [
+    "walmart",
+    "chocolate",
+    0.03485,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chocolate",
+    0.048946,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chocolate",
+    0.0598,
+    0,
+    1
+   ],
+   [
     "provigo",
     "coconut_milk",
     0.005155,
@@ -40478,6 +40815,13 @@
     "superc",
     "coconut_milk",
     0.002552,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "coconut_milk",
+    0.003789,
     0,
     1
    ],
@@ -40528,6 +40872,13 @@
     "condensed_milk~lait_evapore",
     0.004685,
     0.006334,
+    1
+   ],
+   [
+    "walmart",
+    "condensed_milk~lait_evapore",
+    0.004096,
+    0,
     1
    ],
    [
@@ -40594,6 +40945,13 @@
     1
    ],
    [
+    "walmart",
+    "crackers~craquelin",
+    0.0248,
+    0,
+    0
+   ],
+   [
     "adonis",
     "cranberry~canneberge",
     0.008794,
@@ -40636,9 +40994,23 @@
     1
    ],
    [
+    "walmart",
+    "cream_10",
+    0.002941,
+    0,
+    1
+   ],
+   [
     "adonis",
     "cream_35",
     0.024987,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cream_35",
+    0.05588,
     0,
     1
    ],
@@ -40668,6 +41040,13 @@
     "cream_cheese",
     0.016646,
     0.02432,
+    1
+   ],
+   [
+    "walmart",
+    "cream_cheese",
+    0.016646,
+    0,
     1
    ],
    [
@@ -40828,6 +41207,13 @@
     "superc",
     "eggplant",
     0.006592,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "egg",
+    0.014818,
     0,
     1
    ],
@@ -41070,6 +41456,13 @@
     1
    ],
    [
+    "walmart",
+    "grape",
+    0.008774,
+    0,
+    1
+   ],
+   [
     "maxi",
     "gravy",
     0.003659,
@@ -41252,6 +41645,13 @@
     1
    ],
    [
+    "walmart",
+    "ham",
+    0.011213,
+    0,
+    1
+   ],
+   [
     "iga",
     "honey~miel",
     0.015973,
@@ -41290,6 +41690,13 @@
     "provigo",
     "hummus",
     0.016355,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "hummus",
+    0.024088,
     0,
     1
    ],
@@ -41353,6 +41760,13 @@
     "maxi",
     "juice",
     0.001567,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "juice",
+    0.002272,
     0,
     1
    ],
@@ -41567,9 +41981,23 @@
     1
    ],
    [
+    "metro",
+    "maple_syrup",
+    0.014015,
+    0.015417,
+    1
+   ],
+   [
     "provigo",
     "maple_syrup",
     0.008418,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "maple_syrup",
+    0.019987,
     0,
     1
    ],
@@ -41763,6 +42191,13 @@
     1
    ],
    [
+    "walmart",
+    "milk",
+    0.002218,
+    0,
+    1
+   ],
+   [
     "adonis",
     "mini_cucumber",
     0.006592,
@@ -41780,6 +42215,20 @@
     "maxi",
     "mini_cucumber",
     0.00665,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "mini_cucumber",
+    0.006035,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "mint",
+    0.0249,
     0,
     1
    ],
@@ -41945,6 +42394,13 @@
     1
    ],
    [
+    "walmart",
+    "olive_oil",
+    0.009174,
+    0,
+    1
+   ],
+   [
     "adonis",
     "olives~olive_noire",
     0.0149,
@@ -42071,6 +42527,13 @@
     1
    ],
    [
+    "walmart",
+    "onion",
+    0.000868,
+    0,
+    1
+   ],
+   [
     "iga",
     "orange_juice",
     0.002467,
@@ -42152,6 +42615,13 @@
     "orange~clementine",
     0.00265,
     0.004995,
+    1
+   ],
+   [
+    "walmart",
+    "orange~clementine",
+    0.004388,
+    0,
     1
    ],
    [
@@ -42414,6 +42884,13 @@
     1
    ],
    [
+    "walmart",
+    "peanuts",
+    0.008744,
+    0,
+    1
+   ],
+   [
     "superc",
     "pear",
     0.004995,
@@ -42526,6 +43003,20 @@
     1
    ],
    [
+    "walmart",
+    "pepperoni~salami",
+    0.016617,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "pepperoni~salami",
+    0.0598,
+    0,
+    1
+   ],
+   [
     "superc",
     "pepperoni~smoked_meat",
     0.029975,
@@ -42596,6 +43087,13 @@
     1
    ],
    [
+    "walmart",
+    "pie_crust~pate_a_tarte",
+    0.00806,
+    0,
+    1
+   ],
+   [
     "adonis",
     "pie_crust~pate_feuilletee",
     0.004694,
@@ -42628,6 +43126,13 @@
     "plantain",
     0.003285,
     0.004379,
+    1
+   ],
+   [
+    "walmart",
+    "plantain",
+    0.003263,
+    0,
     1
    ],
    [
@@ -42671,6 +43176,13 @@
     0.006592,
     0,
     1
+   ],
+   [
+    "walmart",
+    "pork_chop",
+    0.013977,
+    0,
+    0
    ],
    [
     "bonichoix",
@@ -42855,6 +43367,13 @@
     1
    ],
    [
+    "walmart",
+    "potato",
+    0.000868,
+    0,
+    1
+   ],
+   [
     "adonis",
     "prosciutto",
     0.0249,
@@ -42879,6 +43398,13 @@
     "provigo",
     "prosciutto",
     0.058824,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "prosciutto",
+    0.0598,
     0,
     1
    ],
@@ -43114,6 +43640,20 @@
     1
    ],
    [
+    "walmart",
+    "rice_noodle",
+    0.008278,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "rice_noodle",
+    0.009365,
+    0,
+    1
+   ],
+   [
     "adonis",
     "rice",
     0.003302,
@@ -43160,6 +43700,13 @@
     "rice",
     0.003302,
     0.003698,
+    1
+   ],
+   [
+    "walmart",
+    "rice",
+    0.001996,
+    0,
     1
    ],
    [
@@ -43359,6 +43906,20 @@
     1
    ],
    [
+    "walmart",
+    "salmon",
+    0.019775,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "salmon",
+    0.039969,
+    0,
+    1
+   ],
+   [
     "iga",
     "salsa",
     0.012449,
@@ -43405,6 +43966,13 @@
     "sardine~sardine",
     0.01541,
     0.019817,
+    1
+   ],
+   [
+    "walmart",
+    "sardine~sardine",
+    0.006258,
+    0,
     1
    ],
    [
@@ -43492,6 +44060,13 @@
     0
    ],
    [
+    "walmart",
+    "sausage",
+    0.009624,
+    0,
+    1
+   ],
+   [
     "metro",
     "scallop",
     0.022475,
@@ -43510,6 +44085,13 @@
     "seafood_mix",
     0.019971,
     0.022827,
+    1
+   ],
+   [
+    "walmart",
+    "shortening",
+    0.006542,
+    0,
     1
    ],
    [
@@ -43695,6 +44277,13 @@
     1
    ],
    [
+    "walmart",
+    "shrimp",
+    0.01794,
+    0,
+    1
+   ],
+   [
     "bonichoix",
     "sour_cream",
     0.00798,
@@ -43828,6 +44417,20 @@
     1
    ],
    [
+    "walmart",
+    "sweet_potato",
+    0.003682,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "sweet_potato",
+    0.017571,
+    0,
+    1
+   ],
+   [
     "adonis",
     "swiss~fromage_suisse",
     0.0249,
@@ -43947,6 +44550,13 @@
     1
    ],
    [
+    "walmart",
+    "tomato_sauce",
+    0.003864,
+    0,
+    1
+   ],
+   [
     "adonis",
     "tomato",
     0.006592,
@@ -43996,6 +44606,13 @@
     1
    ],
    [
+    "walmart",
+    "tortilla~tortilla",
+    0.007,
+    0,
+    1
+   ],
+   [
     "iga",
     "trout",
     0.061462,
@@ -44014,6 +44631,13 @@
     "trout",
     0.028638,
     0.033048,
+    1
+   ],
+   [
+    "walmart",
+    "tuna_can",
+    0.010944,
+    0,
     1
    ],
    [
@@ -44063,6 +44687,13 @@
     "vinegar~vinaigre_balsamique",
     0.034025,
     0.042531,
+    1
+   ],
+   [
+    "walmart",
+    "walnuts~noix_de_cajou",
+    0.027379,
+    0,
     1
    ],
    [
