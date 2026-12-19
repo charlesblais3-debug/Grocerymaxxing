@@ -1,266 +1,5 @@
 {
  "weeks": {
-  "2026-11-06": [
-   [
-    "tnt",
-    "avocado",
-    0.005868,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "beef_steak~filet_mignon",
-    0.052888,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "beef_stew~palette_de_boeuf",
-    0.030842,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "bok_choy",
-    0.003042,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "bok_choy",
-    0.003704,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "bread",
-    0.0075,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "bread",
-    0.008529,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "broth_veg",
-    0.002731,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "cabbage",
-    0.002822,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "cauliflower",
-    0.003263,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "chicken_breast",
-    0.013205,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "coconut",
-    0.016667,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "condensed_milk~lait_condense",
-    0.011069,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "egg",
-    0.004545,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "grapefruit",
-    0.009167,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "grape",
-    0.008796,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "lamb",
-    0.028638,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "lamb",
-    0.029989,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "mango",
-    0.02,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "melon~cantaloup",
-    0.00266,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "melon~melon_miel",
-    0.00266,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "orange~orange",
-    0.00194,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "pepperoni~salami",
-    0.016667,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "pork_ribs",
-    0.007474,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "pork_shoulder",
-    0.004387,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "pork_shoulder",
-    0.011001,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "radish",
-    0.00172,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "radish",
-    0.016633,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "rice_noodle~nouille_soba",
-    0.005122,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "rice",
-    0.017767,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "salad_mix",
-    0.008796,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "salmon",
-    0.022024,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "seeds~graine_de_sesame",
-    0.01097,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "sesame_oil",
-    0.019844,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "shrimp",
-    0.026263,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "soy_sauce",
-    0.004932,
-    0,
-    1
-   ],
-   [
-    "tnt",
-    "wine~vin",
-    0.006617,
-    0,
-    1
-   ]
-  ],
   "2026-11-09": [
    [
     "pa",
@@ -3736,13 +3475,6 @@
     "olives~olive_verte",
     0.020937,
     0.023135,
-    1
-   ],
-   [
-    "adonis",
-    "olives",
-    0.0249,
-    0,
     1
    ],
    [
@@ -33728,6 +33460,13 @@
    [
     "adonis",
     "almonds",
+    0.0249,
+    0,
+    0
+   ],
+   [
+    "adonis",
+    "almonds",
     0.02792,
     0.031913,
     1
@@ -35322,6 +35061,13 @@
     0
    ],
    [
+    "adonis",
+    "coffee_ground",
+    0.0399,
+    0,
+    0
+   ],
+   [
     "iga",
     "coffee_ground",
     0.048436,
@@ -36059,6 +35805,13 @@
    [
     "adonis",
     "ham",
+    0.0229,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "ham",
     0.0349,
     0.044742,
     1
@@ -36239,6 +35992,13 @@
     1
    ],
    [
+    "adonis",
+    "hummus",
+    0.01541,
+    0,
+    1
+   ],
+   [
     "iga",
     "hummus",
     0.020493,
@@ -36326,6 +36086,13 @@
     "walmart",
     "juice",
     0.002272,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "kale~kale",
+    0.022024,
     0,
     1
    ],
@@ -37025,7 +36792,21 @@
    [
     "adonis",
     "olives~olive_verte",
+    0.0149,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "olives~olive_verte",
     0.0189,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "olives~olive_verte",
+    0.0199,
     0,
     1
    ],
@@ -37033,6 +36814,13 @@
     "adonis",
     "olives",
     0.0229,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "olives",
+    0.0249,
     0,
     1
    ],
@@ -37562,6 +37350,13 @@
     1
    ],
    [
+    "adonis",
+    "pepperoni~capicollo",
+    0.0299,
+    0,
+    1
+   ],
+   [
     "metro",
     "pepperoni~capicollo",
     0.0309,
@@ -37571,8 +37366,22 @@
    [
     "adonis",
     "pepperoni~mortadelle",
+    0.0149,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "pepperoni~mortadelle",
     0.0179,
     0.026725,
+    1
+   ],
+   [
+    "adonis",
+    "pepperoni~mortadelle",
+    0.034229,
+    0,
     1
    ],
    [
@@ -37607,6 +37416,13 @@
     "superc",
     "pepperoni~pepperoni",
     0.01864,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "pepperoni~salami",
+    0.0429,
     0,
     1
    ],
@@ -38083,6 +37899,13 @@
     "adonis",
     "prosciutto",
     0.0249,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "prosciutto",
+    0.0429,
     0,
     1
    ],
@@ -39256,6 +39079,13 @@
     1
    ],
    [
+    "adonis",
+    "swiss~oka",
+    0.0349,
+    0,
+    1
+   ],
+   [
     "metro",
     "swiss~oka",
     0.0329,
@@ -39396,6 +39226,13 @@
     1
    ],
    [
+    "adonis",
+    "tortilla~pita",
+    0.005733,
+    0,
+    1
+   ],
+   [
     "walmart",
     "tortilla~tortilla",
     0.007,
@@ -39499,6 +39336,13 @@
     0.003255,
     0.005075,
     1
+   ],
+   [
+    "adonis",
+    "walnuts~noix_de_cajou",
+    0.0349,
+    0,
+    0
    ],
    [
     "walmart",
@@ -40181,6 +40025,7 @@
     0,
     1
    ]
-  ]
+  ],
+  "2026-12-20": []
  }
 }
