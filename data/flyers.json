@@ -1,4 +1,4 @@
-{"fetchedAt":"2026-12-20T15:42:34.422Z","source":"Flipp","regions":{
+{"fetchedAt":"2026-12-21T17:14:28.416Z","source":"Flipp","regions":{
  "montreal": {
   "label": "Montréal",
   "postal": "H2X",
@@ -7,26 +7,26 @@
    "8253904",
    "8268358",
    "8281214",
-   "8234425",
    "8285610",
    "8226670",
    "8283898",
    "8269097",
+   "8288822",
    "8266328",
    "8267462",
-   "8250698",
+   "8234425",
+   "8232800",
    "8277592",
    "8275389",
    "8266222",
-   "8281404",
    "8269351",
+   "8250698",
    "8277611",
    "8221275",
    "8269427",
    "8258934",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  },
  "laval-rive-nord": {
@@ -37,26 +37,26 @@
    "8253904",
    "8268358",
    "8281220",
-   "8234425",
    "8285610",
    "8226670",
    "8283898",
    "8269097",
+   "8288822",
    "8266328",
    "8267462",
-   "8250698",
+   "8234425",
+   "8232800",
    "8277592",
    "8275389",
    "8266223",
-   "8281404",
    "8269351",
+   "8250698",
    "8277611",
    "8221275",
    "8269427",
    "8258934",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  },
  "rive-sud": {
@@ -67,25 +67,25 @@
    "8253904",
    "8268358",
    "8281220",
-   "8234425",
    "8285610",
    "8226670",
    "8283898",
    "8269097",
+   "8288822",
    "8266328",
-   "8250698",
+   "8234425",
+   "8232800",
    "8277592",
    "8275389",
    "8266223",
-   "8281404",
    "8269351",
+   "8250698",
    "8277615",
    "8221275",
    "8269427",
    "8258934",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  },
  "quebec": {
@@ -96,21 +96,21 @@
    "8253904",
    "8268358",
    "8281218",
-   "8234425",
    "8226670",
    "8269097",
+   "8288822",
    "8266328",
-   "8250698",
+   "8234425",
+   "8232800",
    "8275389",
    "8266222",
-   "8281404",
    "8269351",
+   "8250698",
    "8277611",
    "8221275",
    "8258934",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  },
  "sherbrooke": {
@@ -120,19 +120,19 @@
    "8253904",
    "8268358",
    "8281218",
-   "8234425",
    "8226670",
    "8269097",
+   "8288822",
    "8266328",
-   "8250698",
+   "8234425",
+   "8232800",
    "8277592",
    "8275389",
    "8266222",
-   "8281404",
+   "8250698",
    "8277611",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  },
  "gatineau": {
@@ -143,21 +143,21 @@
    "8253904",
    "8268358",
    "8281218",
-   "8234425",
    "8285609",
    "8226670",
    "8269097",
+   "8288822",
    "8266328",
-   "8250698",
+   "8234425",
+   "8232800",
    "8277592",
    "8275389",
    "8266223",
-   "8281404",
    "8269351",
+   "8250698",
    "8277611",
    "8221275",
-   "8274408",
-   "8232800"
+   "8274408"
   ]
  },
  "trois-rivieres": {
@@ -166,19 +166,19 @@
   "flyers": [
    "8268358",
    "8281218",
-   "8234425",
    "8226670",
    "8269097",
+   "8288822",
    "8266328",
-   "8250698",
+   "8234425",
+   "8232800",
    "8275389",
    "8266222",
-   "8281404",
    "8269351",
+   "8250698",
    "8277611",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  },
  "saguenay": {
@@ -188,24 +188,24 @@
    "8253904",
    "8268358",
    "8281216",
-   "8234425",
    "8226670",
    "8269097",
+   "8288822",
    "8266328",
-   "8250698",
+   "8234425",
+   "8232800",
    "8275389",
    "8266222",
-   "8281404",
    "8269351",
+   "8250698",
    "8277611",
    "8274408",
-   "8281727",
-   "8232800"
+   "8281727"
   ]
  }
 },
 "flyers":{
-"8221275":{"head":{"id":"8221275","store":"adonis","merchant":"Adonis","name":"Weekly","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","cats":"All Flyers,Groceries,Holiday Gifting"},"items":[
+"8221275":{"head":{"id":"8221275","store":"adonis","merchant":"Adonis","name":"Weekly","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","cats":"All Flyers,Groceries"},"items":[
 {"id":"1052892208","name":"FROMAGE AKAWIE","price":2.99,"img":"https://f.wishabi.net/page_items/439844416/1794013870/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"},
 {"id":"1052892260","name":"ROULEAUX AU FROMAGE","price":14.4,"img":"https://f.wishabi.net/page_items/439844442/1794013873/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"},
 {"id":"1052892268","name":"BOUCHÉES SHISH TAOUK, PIZZAS, DU ÉPINARDS ET FROMAGE","price":11.88,"img":"https://f.wishabi.net/page_items/439844446/1794013878/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"},
@@ -269,7 +269,7 @@
 {"id":"1052892256","name":"PLATEAU SUSHI SHAWARMA MIXTE","price":49,"img":"https://f.wishabi.net/page_items/439844440/1794013870/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"},
 {"id":"1052892284","name":"DINDE CUITE","price":300,"img":"https://f.wishabi.net/page_items/439956862/1794013870/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"}
 ]},
-"8226670":{"head":{"id":"8226670","store":"walmart","merchant":"Walmart","name":"Livret Réceptions des Fêtes","from":"2026-11-26T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","general":true,"cats":"All Flyers,Home & Garden,Holiday Gifting"},"items":[
+"8226670":{"head":{"id":"8226670","store":"walmart","merchant":"Walmart","name":"Livret Réceptions des Fêtes","from":"2026-11-26T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","general":true,"cats":"All Flyers,Home & Garden"},"items":[
 {"id":"1053853508","name":"Vaisselle Thyme & Table","brand":"Thyme & Table","desc":"50251522","price":14.97,"pre":"À partir de","img":"https://f.wishabi.net/page_items/440350252/1795536908/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1058609905","name":"Craquelins Ritz","brand":"Ritz","desc":"162 - 200 g N° 50297426","price":2.48,"story":"Chute de prix","img":"https://f.wishabi.net/page_items/440350383/1795538637/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1058609912","name":"Craquelins Crispers","brand":"CRISPERS","desc":"145 g N°31176751","price":2.48,"img":"https://f.wishabi.net/page_items/440350385/1795538639/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
@@ -291,6 +291,12 @@
 {"id":"1053853701","name":"Croustilles de maïs biologiques Que Pasa","brand":"Que Pasa","desc":"salées, non salées ou au maïs bleu 30083064","price":3.97,"story":"Chute de prix","img":"https://f.wishabi.net/page_items/440350285/1794852688/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1}
 ]},
 "8232800":{"head":{"id":"8232800","store":"iga","merchant":"IGA","name":"Recevoir en beauté","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","cats":"All Flyers,Groceries"},"items":[
+{"id":"1062041309","name":"MONSIEUR GUSTAV™ Arôme de fumée","price":18,"img":"https://f.wishabi.net/page_items/443129910/1796871333/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
+{"id":"1062041343","name":"ARILLES DE GRENADE","brand":"well FRESH","desc":"Produit d'Égypte 113 g","price":3.99,"was":4.99,"img":"https://f.wishabi.net/page_items/443066611/1796871327/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
+{"id":"1062041356","name":"BOISSON PÉTILLANTE SANS ALCOOL COMPLIMENTS SPRITZ","brand":"Compliments","price":5.49,"img":"https://f.wishabi.net/page_items/443129955/1796871331/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
+{"id":"1062041299","name":"PETITS SAUCISSONS FURCA","brand":"Furca","desc":"Emballage de 2 170 g Sélection variée","price":7.99,"story":"Maintenant offert en emballage de 2 saucissons","img":"https://f.wishabi.net/page_items/443129907/1796871330/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
+{"id":"1062041328","name":"JUS DEL MONTE","brand":"Del Monte","price":4.98,"img":"https://f.wishabi.net/page_items/443066606/1796871324/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
+{"id":"1062041351","name":"EAU PÉTILLANTE COMPLIMENTS SPARKLING WATER","brand":"Compliments","price":8.49,"img":"https://f.wishabi.net/page_items/443129953/1796871330/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041353","name":"JUS DEL MONTE","brand":"Del Monte","price":4.98,"img":"https://f.wishabi.net/page_items/443129954/1796871330/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041302","name":"RICARDO CHEESE FONDUE","brand":"Ricardo","price":28.99,"img":"https://f.wishabi.net/page_items/443129908/1796871331/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041317","name":"ILE DE FRANCE","price":18,"img":"https://f.wishabi.net/page_items/443129913/1796871336/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
@@ -306,8 +312,6 @@
 {"id":"1062041276","name":"SAUCISSES PRÉCUITES C'EST PRET! À CUIRE","price":6.99,"img":"https://f.wishabi.net/page_items/443129799/1796871328/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041285","name":"SAUCISSONS FURCA","brand":"Furca","desc":"Sélection variée","price":3.99,"post":"/lb 18,10$/kg","was":21.27,"img":"https://f.wishabi.net/page_items/443066623/1796871326/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
 {"id":"1062041293","name":"SAUCISSONS FURCA","brand":"Furca","desc":"Sélection variée","price":3.99,"post":"/lb 18,10$/kg","was":21.27,"img":"https://f.wishabi.net/page_items/443129905/1796871328/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
-{"id":"1062041309","name":"MONSIEUR GUSTAV™ Arôme de fumée","price":18,"img":"https://f.wishabi.net/page_items/443129910/1796871333/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
-{"id":"1062041299","name":"PETITS SAUCISSONS FURCA","brand":"Furca","desc":"Emballage de 2 170 g Sélection variée","price":7.99,"story":"Maintenant offert en emballage de 2 saucissons","img":"https://f.wishabi.net/page_items/443129907/1796871330/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
 {"id":"1062041279","name":"FONDUE AU FROMAGE RICARDO","brand":"Ricardo","price":28.99,"img":"https://f.wishabi.net/page_items/443066621/1796871324/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041315","name":"ROQUEFORT","desc":"Prix courant : de 7,29 $ à 10,99 $","price":18,"pre":"3 POUR","story":"Faites votre sélection parmi plus de 60 articles participants !","img":"https://f.wishabi.net/page_items/443129912/1796871335/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
 {"id":"1062041312","name":"LE CALENDOS","price":18,"img":"https://f.wishabi.net/page_items/443129911/1796871334/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
@@ -318,12 +322,8 @@
 {"id":"1062041346","name":"SIROP À COCKTAIL FITCOOK","brand":"FITCOOK","price":9.99,"img":"https://f.wishabi.net/page_items/443066613/1796871328/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041337","name":"COCKTAIL À LA CANNEBERGE COMPLIMENTS","brand":"Compliments","price":3.99,"img":"https://f.wishabi.net/page_items/443066609/1796871326/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041344","name":"BOISSON PÉTILLANTE 1642","brand":"1642","price":7.99,"img":"https://f.wishabi.net/page_items/443066612/1796871328/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
-{"id":"1062041356","name":"BOISSON PÉTILLANTE SANS ALCOOL COMPLIMENTS SPRITZ","brand":"Compliments","price":5.49,"img":"https://f.wishabi.net/page_items/443129955/1796871331/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
-{"id":"1062041328","name":"JUS DEL MONTE","brand":"Del Monte","price":4.98,"img":"https://f.wishabi.net/page_items/443066606/1796871324/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041335","name":"ORANGES COMPLIMENTS","desc":"Produit d'Espagne ou d'Afrique du Sud 1,36 kg","price":4.99,"was":5.99,"img":"https://f.wishabi.net/page_items/443066608/1796871325/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
-{"id":"1062041351","name":"EAU PÉTILLANTE COMPLIMENTS SPARKLING WATER","brand":"Compliments","price":8.49,"img":"https://f.wishabi.net/page_items/443129953/1796871330/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041340","name":"EAU PÉTILLANTE COMPLIMENTS","brand":"Compliments","price":8.49,"img":"https://f.wishabi.net/page_items/443066610/1796871326/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
-{"id":"1062041343","name":"ARILLES DE GRENADE","brand":"well FRESH","desc":"Produit d'Égypte 113 g","price":3.99,"was":4.99,"img":"https://f.wishabi.net/page_items/443066611/1796871327/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
 {"id":"1062041333","name":"MOCKTAIL MONTELLIER","brand":"Montellier","price":7.99,"img":"https://f.wishabi.net/page_items/443066607/1796871325/extra_large.jpg","from":"2026-11-19T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"}
 ]},
 "8234425":{"head":{"id":"8234425","store":"iga","merchant":"IGA","name":"Place aux desserts","from":"2026-11-26T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","cats":"All Flyers,Groceries"},"items":[
@@ -358,7 +358,7 @@
 {"id":"1062041116","name":"TARTINADE FAVUZZI","brand":"Favuzzi","price":12.99,"img":"https://f.wishabi.net/page_items/443066694/1796856842/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"},
 {"id":"1062041114","name":"CHOCOLAT CHAUD À L'ANCIENNE CHOCOLATS FAVORIS","brand":"CHOCOLATS FAVORIS","price":7.49,"img":"https://f.wishabi.net/page_items/443066693/1796856841/extra_large.jpg","from":"2026-11-26T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00"}
 ]},
-"8250698":{"head":{"id":"8250698","store":"walmart","merchant":"Walmart","name":"Livret de cadeaux","from":"2026-12-02T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","general":true,"cats":"All Flyers,General Merchandise,Holiday Gifting"},"items":[
+"8250698":{"head":{"id":"8250698","store":"walmart","merchant":"Walmart","name":"Livret de cadeaux","from":"2026-12-02T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","general":true,"cats":"All Flyers,General Merchandise"},"items":[
 {"id":"1059781208","name":"Machine à espresso Essenza Mini de Nespresso","price":179.99,"img":"https://f.wishabi.net/page_items/442908407/1796740118/extra_large.jpg","from":"2026-12-02T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1057323195","name":"Four à pain en fonte Tramontina 24,1 cm","price":79.99,"story":"Économisez 70 $","img":"https://f.wishabi.net/page_items/442101631/1795729995/extra_large.jpg","from":"2026-12-02T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1}
 ]},
@@ -1169,7 +1169,7 @@
 {"id":"1060186632","name":"saumon Atlantique fumé Irrésistible | Irrésistible frozen smoked Atlantic salmon","desc":"surgelé, tranché,130 g","price":9.99,"img":"https://f.wishabi.net/page_items/443014446/1796837498/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1060186698","name":"pain belge à l'ancienne Première Moisson | Première Moisson Old-Fashioned Belgian loaf","desc":"500 g","price":4.99,"img":"https://f.wishabi.net/page_items/443014486/1796837494/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1}
 ]},
-"8267462":{"head":{"id":"8267462","store":"pa","merchant":"Supermarche PA","name":"Weekly Flyer","from":"2026-12-14T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries,Holiday Gifting"},"items":[
+"8267462":{"head":{"id":"8267462","store":"pa","merchant":"Supermarche PA","name":"Weekly Flyer","from":"2026-12-14T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries"},"items":[
 {"id":"1060261511","name":"FIGUES | Figs","desc":"Boîte • Box","price":6.99,"img":"https://f.wishabi.net/page_items/443067233/1796876687/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
 {"id":"1060261203","name":"MELON CANARY OU SANTA CLAUS","price":3.99,"img":"https://f.wishabi.net/page_items/443067160/1796876682/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
 {"id":"1060261499","name":"AVOCATS | Avocadoes","desc":"GROS FRUIT","price":5,"pre":"4/","img":"https://f.wishabi.net/page_items/443067229/1796876684/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
@@ -1460,7 +1460,7 @@
 {"id":"1060301810","name":"poivrons doux de couleurs","desc":"Mexique, 4 un.","price":6.99,"post":"ch.","was":7.99,"img":"https://f.wishabi.net/page_items/443133213/1796889041/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1060301871","name":"CHAMPIGNONS BLANCS | WHITE MUSHROOMS","desc":"Canada, 227 g","price":1.99,"story":"33% DE RABAIS","img":"https://f.wishabi.net/page_items/443133225/1796889050/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1}
 ]},
-"8268358":{"head":{"id":"8268358","store":"walmart","merchant":"Walmart","name":"Circulaire","from":"2026-12-17T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries,Holiday Gifting,General Merchandise"},"items":[
+"8268358":{"head":{"id":"8268358","store":"walmart","merchant":"Walmart","name":"Circulaire","from":"2026-12-17T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries,General Merchandise"},"items":[
 {"id":"1060323341","name":"Mandarines Mon marché fraîcheur","brand":"Mon Marché Fraîcheur","desc":"Le sac. Produit des États-Unis ou du Maroc. 907 g. 30673620","price":3.98,"img":"https://f.wishabi.net/page_items/443133012/1797022867/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
 {"id":"1060323381","name":"Fines menthes After Eight","brand":"After Eight","desc":"Chac. Variétés sélectionnées. 200 g. Nº 30151515","price":4.98,"post":"taxable","img":"https://f.wishabi.net/page_items/443159522/1797022869/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
 {"id":"1060324722","name":"Framboises ou mûres","desc":"Le paq. Produits des États-Unis ou du Mexique. N° 30087402.","price":3.97,"img":"https://f.wishabi.net/page_items/443137450/1797022878/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
@@ -2021,7 +2021,7 @@
 {"id":"1060980603","name":"GÂTEAUX MINI MOUSSE | MINI MOUSSE CAKES","price":12.99,"img":"https://f.wishabi.net/page_items/443429784/1797269561/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"},
 {"id":"1060980556","name":"JEUNE DINDON IRRÉSISTIBLE | IRRÉSISTIBLE YOUNG","price":3.29,"img":"https://f.wishabi.net/page_items/443429758/1797269255/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00"}
 ]},
-"8275389":{"head":{"id":"8275389","store":"walmart","merchant":"Walmart","name":"De l'Après-Noël","from":"2026-12-20T21:00:00-05:00","to":"2026-12-30T23:59:59-05:00","general":true,"cats":"All Flyers,Home & Garden,General Merchandise"},"items":[
+"8275389":{"head":{"id":"8275389","store":"walmart","merchant":"Walmart","name":"De l'Après-Noël","from":"2026-12-20T21:00:00-05:00","to":"2026-12-30T23:59:59-05:00","general":true,"cats":"All Flyers,Home & Garden,General Merchandise,Boxing Week"},"items":[
 {"id":"1061098819","name":"Machine à espresso mince Beautiful","brand":"Beautiful","desc":"Chac. N°50658921","price":89.98,"img":"https://f.wishabi.net/page_items/443471088/1797388362/extra_large.jpg","from":"2026-12-20T21:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
 {"id":"1062160073","name":"Panini basketball trading cards bundles","brand":"Panini!","desc":"Chac","price":69.98,"img":"https://f.wishabi.net/page_items/444066898/1797525057/extra_large.jpg","from":"2026-12-20T21:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
 {"id":"1061098794","name":"Grille-pain four à friture à air chaud Cuisinart","brand":"Cuisinart","desc":"Each. N° 50521058.","price":139.97,"story":"ÉCONOMISEZ 60$","img":"https://f.wishabi.net/page_items/443471084/1797388359/extra_large.jpg","from":"2026-12-20T21:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
@@ -4723,19 +4723,6 @@
 {"id":"1061387479","name":"PAIN AUX RAISINS SUN-MAID","brand":"Sun-Maid","desc":"(450 g) Sélection variée Rég. 4,99$ à 6,49$","price":3.99,"img":"https://f.wishabi.net/page_items/443702696/1797219234/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1061394095","name":"BETTERAVES MARINÉES STRUB'S","brand":"Strub's","desc":"(750 mL) Rég. 5,79$ à 6,79$","price":3.99,"img":"https://f.wishabi.net/page_items/443702794/1797219251/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1}
 ]},
-"8281404":{"head":{"id":"8281404","store":"costco","merchant":"Costco","name":"Costco Grocery","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries"},"items":[
-{"id":"1061439164","name":"Yupik - Graines de citrouilles, 2 kg","brand":"Yupik","desc":"S'applique aux commandes passées du 07/12/26 au 20/12/26. • Poids total : 2 kg • Graines décortiquées • Non salé • Cru • Cachère","price":17.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745728/1797275288/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439162","name":"Canneberges séchées entières et juteuses Craisins d'Ocean Spray, 1,8 kg","brand":"Ocean Spray","desc":"• Séchées avec soin pour un gout des plus frais • Sans arômes ni agents de conservation artificiels • Source de fibres • Sans gluten","price":14.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745741/1797275288/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439160","name":"Mozzarella bufflonne Ponte Reale Donna Christina 125 g (4,4 oz) paquet de 12","desc":"S'applique aux commandes passées du 14/12/26 au 20/12/26.","price":99.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745740/1797275287/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439153","name":"Wolfe - Miel brut biologique crémeux, 1 kg","brand":"Wolfe","desc":"S'applique aux commandes passées du 14/12/26 au 20/12/26. • Miel brut biologique • 1 kg • Certifié casher • Sans OGM • Produit du Canada","price":12.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745723/1797275283/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439145","name":"Café instantané Nescafé, Mélange riche, 475 g","brand":"Nescafé","desc":"S'applique aux commandes passées du 23/11/26 au 20/12/26. • Café instantané Riche • provenant de sources responsables • riche et délicieux avec un arôme savoureux • délicieux : café pur à 100 % • ajou","price":15.49,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745721/1797275281/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439086","name":"Ritz- Craquelins originaux, 1,74 kg","brand":"Ritz","desc":"S'applique aux commandes passées du 23/11/26 au 20/12/26. • Craquelins-collations feuilletés et délicieux avec une saveur riche et beurrée dans chaque sachet • Les sachets de craquelins emballés indiv","price":13.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745703/1797275283/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439094","name":"Rodelle - Cacao de cuisson gourmand, 700 g","brand":"Rodelle","desc":"S'applique aux commandes passées du 07/12/26 au 20/12/26. • 100 % cacao gourmand • 700 g • Cachère • Sans gluten • Non sucré","price":20.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745706/1797275285/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439240","name":"The Rice Stuff Box - Assortiment de riz, 18 × 75 g","brand":"The Rice Stuff","desc":"S'applique aux commandes passées du 14/12/26 au 20/12/26. • Sans OGM • Sans glute • Sans arôme artificiel ni colorants ajoutés • Végétalien • Assortiment: Curry rouge Thaï 6 × 75 g, Poulet champignon ","price":49.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745762/1797275286/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439212","name":"Steak de thon ahi 4,54 kg (10 lb)","desc":"S'applique aux commandes passées du 02/11/26 au 22/12/26. • Steak de thon ahi • 4,54 kg (10 lb) • Sauvages capturés • Produit du Mexique","price":199.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745776/1797275292/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439257","name":"Aysen Filets de saumon Coho en portions 4,54 kg (10 lb)","desc":"S'applique aux commandes passées du 02/11/26 au 22/12/26. • Aysen Filets de saumon Coho en portions • 4,54 kg (10 lb) • Sans hormones ni antibiotiques • Produit du Chili","price":199.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745797/1797275289/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1},
-{"id":"1061439236","name":"Toblerone - Chocolate au lait avec nougat au miel et aux Amandes, 750 g","brand":"Toblerone","desc":"S'applique aux commandes passées du 10/12/26 au 20/12/26. • Chocolat au lait avec nougat au miel et aux amandes • Fabriqué en Suisse","price":19.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/443745760/1797275284/extra_large.jpg","from":"2026-12-14T00:00:00-05:00","to":"2026-12-20T23:59:59-05:00","food":1,"d":1}
-]},
 "8281727":{"head":{"id":"8281727","store":"tradition","merchant":"Les Marchés Tradition","name":"Québec","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries"},"items":[
 {"id":"1061477082","name":"VIN BLANC OU ROUGE RICARDO","brand":"Ricardo","desc":"750 mL","price":14.99,"post":"+tx","was":17.99,"img":"https://f.wishabi.net/page_items/443726830/1797263154/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
 {"id":"1061475982","name":"CLEMENTINES","brand":"Maroc Star","desc":"Product of Morocco or Spain 1.8 kg","price":4.77,"pre":"Prix Membre Scène+","was":8.99,"img":"https://f.wishabi.net/page_items/443726661/1797278704/extra_large.jpg","from":"2026-12-17T00:00:00-05:00","to":"2026-12-23T23:59:59-05:00","food":1,"d":1},
@@ -4908,5 +4895,17 @@
 {"id":"1062011974","name":"MARUTAI RAMEN, 178G-194G","price":5.9,"pre":"2/","post":"ou 4$/ch","img":"https://f.wishabi.net/page_items/444016672/1797463382/extra_large.jpg","from":"2026-12-18T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
 {"id":"1062011959","name":"EZCOOK PÉTONCLES À L'AIL ET AUX VERMICELLES, 200G","price":8,"pre":"2/","post":"ou 4.97 /ch","img":"https://f.wishabi.net/page_items/444016668/1797463378/extra_large.jpg","from":"2026-12-18T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1},
 {"id":"1062011455","name":"AROY-D RIZ GLUANT À LA MANGUE CONGELÉ, 250G","price":4.99,"post":"/ch +taxes","img":"https://f.wishabi.net/page_items/444016719/1797463372/extra_large.jpg","from":"2026-12-18T00:00:00-05:00","to":"2026-12-24T23:59:59-05:00","food":1,"d":1}
+]},
+"8288822":{"head":{"id":"8288822","store":"costco","merchant":"Costco","name":"Circulaire","from":"2026-12-21T00:00:00-05:00","to":"2027-01-03T23:59:59-05:00","general":true,"cats":"All Flyers,General Merchandise"},"items":[
+{"id":"1062428164","name":"Céréales au miel et aux noix Cheerios de General Mills","brand":"General Mills","desc":"1,51 kg #1134668","price":7.99,"story":"ÉCONOMISEZ 2$","img":"https://f.wishabi.net/page_items/444233606/1797626188/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428159","name":"Édulcorant sans calories Splenda","brand":"SPLENDA®","desc":"1000 sachets #395960","price":19.99,"story":"ÉCONOMISEZ 7$","img":"https://f.wishabi.net/page_items/444233604/1797626187/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428181","name":"Flocons d'avoine germés biologiques One Degree","brand":"One Degree","desc":"2,27 kg #1380620","price":8.99,"story":"ÉCONOMISEZ 3$","img":"https://f.wishabi.net/page_items/444233588/1797626189/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428183","name":"Thon dans l'huile d'olive Rio Mare","brand":"Rio Mare","desc":"4 × 160 g #367154","price":11.99,"story":"ÉCONOMISEZ 3$","img":"https://f.wishabi.net/page_items/444233589/1797626189/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428123","name":"Machine à crème glacée et gâteries glacées 11-en-1 Creami XL Deluxe de Ninja","brand":"Ninja","desc":"inclus : 3 trés grands contenants (709 ml) et un outil pour mélanger, #44445590","price":199.99,"post":"*","story":"ÉCONOMISEZ 50 $","img":"https://f.wishabi.net/page_items/444233616/1797626191/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428186","name":"Mayonnaise Kewpie","brand":"Kewpie","desc":"710 ml #1710454","price":6.99,"story":"ÉCONOMISEZ 2$","img":"https://f.wishabi.net/page_items/444233590/1797626190/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428202","name":"Sauté de nouilles udon au teriyaki Pulmuone","brand":"Pulmuone","desc":"877 g #2062082","price":8.99,"story":"ÉCONOMISEZ 3,50$","img":"https://f.wishabi.net/page_items/444233577/1797626186/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428223","name":"Guacamole traditionnelle consistante Good Foods","brand":"Good Foods","desc":"3 × 283 g 676857","price":9.99,"story":"ÉCONOMISEZ 4 $","img":"https://f.wishabi.net/page_items/444233555/1797626188/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428294","name":"Crème de jour Regenerist de Olay","brand":"Olay","desc":"2 × 50 ml #2025235","price":43.99,"story":"ÉCONOMISEZ 11$","img":"https://f.wishabi.net/page_items/444233537/1797626186/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1},
+{"id":"1062428205","name":"Tortellini arc-en-ciel aux sept fromages Olivieri","brand":"Olivieri","desc":"3 x 750 g #1391931","price":13.99,"story":"ÉCONOMISEZ 4 $","img":"https://f.wishabi.net/page_items/444233579/1797626187/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2027-01-17T23:59:59-05:00","food":1,"d":1}
 ]}
 }}
