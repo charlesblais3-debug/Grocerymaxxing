@@ -39643,9 +39643,37 @@
   "2026-12-21": [
    [
     "costco",
+    "chips",
+    0.012315,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "coffee_ground",
+    0.032611,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "crackers~craquelin",
+    0.015883,
+    0,
+    1
+   ],
+   [
+    "costco",
     "granola~cereale",
     0.005291,
     0.006614,
+    1
+   ],
+   [
+    "costco",
+    "granola~cereale",
+    0.006616,
+    0,
     1
    ],
    [
@@ -39664,9 +39692,37 @@
    ],
    [
     "costco",
+    "mayo",
+    0.015294,
+    0,
+    1
+   ],
+   [
+    "costco",
     "oats",
     0.00396,
     0.005283,
+    1
+   ],
+   [
+    "costco",
+    "oats",
+    0.004453,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "oats",
+    0.006163,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "orange~orange",
+    0.013196,
+    0,
     1
    ],
    [
@@ -39681,6 +39737,13 @@
     "rice_noodle~nouille_udon",
     0.010251,
     0.014239,
+    0
+   ],
+   [
+    "costco",
+    "seeds~graine_de_sesame",
+    0.005495,
+    0,
     0
    ]
   ]
