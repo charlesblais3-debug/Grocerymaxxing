@@ -1,483 +1,5 @@
 {
  "weeks": {
-  "2026-11-16": [
-   [
-    "pa",
-    "banana",
-    0.001521,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "beef_ground",
-    0.011001,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "beef_steak~contre_filet",
-    0.033047,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "beet",
-    0.00598,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "beet",
-    0.008375,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "bell_pepper",
-    0.014693,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "bread",
-    0.005629,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "bread",
-    0.005817,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "bread",
-    0.00898,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "brie",
-    0.022024,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "broccoli",
-    0.004286,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "buttermilk",
-    0.00599,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "cheddar",
-    0.0399,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "chicken_breast",
-    0.033047,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "chicken_whole",
-    0.007694,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "crackers~craquelin",
-    0.0074,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "crackers~craquelin",
-    0.020265,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "cream_35",
-    0.01396,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "cucumber",
-    0.014509,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "fennel",
-    0.008,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "feta",
-    0.013205,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "frozen_veg",
-    0.007756,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "granola~cereale",
-    0.007181,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "granola~cereale",
-    0.009082,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "granola~cereale",
-    0.014094,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "ham",
-    0.009899,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "ham",
-    0.04792,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "hot_pepper~jalapeno",
-    0.013514,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "hummus",
-    0.015866,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "juice",
-    0.002536,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "leek",
-    0.00532,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "lettuce",
-    0.005863,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "mango",
-    0.02641,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "milk",
-    0.002422,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "mozzarella",
-    0.0189,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "oats",
-    0.006053,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "oats",
-    0.00999,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "olive_oil",
-    0.005424,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "orange~clementine",
-    0.003296,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "orange~orange",
-    0.002932,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "parmesan",
-    0.0299,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "pasta~pate_alimentaire",
-    0.002623,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pasta~pate_alimentaire",
-    0.00398,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pasta~pate_alimentaire",
-    0.02396,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "peanut_butter~beurre_arachide",
-    0.005495,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "peanut_butter~beurre_arachide",
-    0.00798,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pear",
-    0.004495,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pepperoni~mortadelle",
-    0.0228,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pickles~cornichon",
-    0.007483,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pie_crust~pate_feuilletee",
-    0.008321,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "pork_chop",
-    0.029382,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "prosciutto",
-    0.0549,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "rice",
-    0.00532,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "ricotta~cottage",
-    0.01398,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "salmon_smoked",
-    0.06796,
-    0,
-    1
-   ],
-   [
-    "costco",
-    "salmon",
-    0.044051,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "shrimp",
-    0.013216,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "swiss~gouda",
-    0.0199,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "tofu",
-    0.008682,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "tomato",
-    0.011701,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "tuna_can",
-    0.01,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "vinegar~vinaigre_de_cidre",
-    0.009409,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "walnuts~pistache",
-    0.031973,
-    0,
-    0
-   ],
-   [
-    "pa",
-    "white_beans~legumineuse",
-    0.005402,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "white_fish~fletan",
-    0.04407,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "white_fish~sole",
-    0.022024,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "wonton",
-    0.015308,
-    0,
-    1
-   ],
-   [
-    "pa",
-    "yogurt",
-    0.00599,
-    0,
-    1
-   ]
-  ],
   "2026-11-18": [
    [
     "mayrand",
@@ -3352,6 +2874,13 @@
     1
    ],
    [
+    "iga",
+    "orange~orange",
+    0.004404,
+    0.005139,
+    1
+   ],
+   [
     "maxi",
     "orange~orange",
     0.003674,
@@ -3719,7 +3248,7 @@
     "iga",
     "pepperoni~salami",
     0.047,
-    0,
+    0.05875,
     1
    ],
    [
@@ -27493,39 +27022,11 @@
     0
    ],
    [
-    "iga",
-    "beef_steak",
-    0.022024,
-    0,
-    1
-   ],
-   [
-    "metro",
-    "beef_steak",
-    0.028638,
-    0.030184,
-    1
-   ],
-   [
-    "metro",
-    "beef_steak",
-    0.071384,
-    0.078094,
-    1
-   ],
-   [
     "provigo",
     "beef_steak",
     0.039683,
     0,
     1
-   ],
-   [
-    "superc",
-    "beef_steak",
-    0.037213,
-    0,
-    0
    ],
    [
     "metro",
@@ -29187,20 +28688,6 @@
     0
    ],
    [
-    "kimphat",
-    "duck",
-    0.008679,
-    0.011048,
-    0
-   ],
-   [
-    "superc",
-    "duck",
-    0.011001,
-    0.013982,
-    0
-   ],
-   [
     "bonichoix",
     "egg",
     0.005288,
@@ -29864,13 +29351,6 @@
     0.020479,
     0,
     1
-   ],
-   [
-    "iga",
-    "jam",
-    0.012277,
-    0,
-    0
    ],
    [
     "maxi",
@@ -30605,55 +30085,6 @@
     "olives~olive_verte",
     0.0199,
     0,
-    1
-   ],
-   [
-    "adonis",
-    "olives",
-    0.0229,
-    0,
-    1
-   ],
-   [
-    "adonis",
-    "olives",
-    0.0249,
-    0,
-    1
-   ],
-   [
-    "iga",
-    "olives",
-    0.012521,
-    0,
-    1
-   ],
-   [
-    "iga",
-    "olives",
-    0.016844,
-    0,
-    1
-   ],
-   [
-    "superc",
-    "olives",
-    0.0124,
-    0.016839,
-    1
-   ],
-   [
-    "superc",
-    "olives",
-    0.015511,
-    0,
-    1
-   ],
-   [
-    "superc",
-    "olives",
-    0.026633,
-    0.029962,
     1
    ],
    [
@@ -31980,20 +31411,6 @@
     1
    ],
    [
-    "kimphat",
-    "rice_noodle",
-    0.006586,
-    0.008786,
-    1
-   ],
-   [
-    "kimphat",
-    "rice_noodle",
-    0.008317,
-    0.00998,
-    1
-   ],
-   [
     "walmart",
     "rice_noodle",
     0.008278,
@@ -32344,48 +31761,6 @@
     1
    ],
    [
-    "adonis",
-    "sausage",
-    0.019819,
-    0.024219,
-    1
-   ],
-   [
-    "bonichoix",
-    "sausage",
-    0.01908,
-    0.020816,
-    0
-   ],
-   [
-    "iga",
-    "sausage",
-    0.013319,
-    0.016276,
-    1
-   ],
-   [
-    "maxi",
-    "sausage",
-    0.011837,
-    0,
-    1
-   ],
-   [
-    "metro",
-    "sausage",
-    0.013205,
-    0,
-    1
-   ],
-   [
-    "metro",
-    "sausage",
-    0.026433,
-    0.028627,
-    1
-   ],
-   [
     "provigo",
     "sausage",
     0.017333,
@@ -32398,27 +31773,6 @@
     0.02,
     0,
     1
-   ],
-   [
-    "superc",
-    "sausage",
-    0.014741,
-    0.018441,
-    1
-   ],
-   [
-    "superc",
-    "sausage",
-    0.025304,
-    0,
-    0
-   ],
-   [
-    "tradition",
-    "sausage",
-    0.020816,
-    0,
-    0
    ],
    [
     "walmart",
@@ -32740,13 +32094,6 @@
     "spinach~roquette",
     0.015288,
     0.022397,
-    1
-   ],
-   [
-    "kimphat",
-    "squash",
-    0.00194,
-    0.003506,
     1
    ],
    [
@@ -33100,20 +32447,6 @@
     1
    ],
    [
-    "iga",
-    "veg_oil",
-    0.004344,
-    0,
-    1
-   ],
-   [
-    "kimphat",
-    "veg_oil",
-    0.002717,
-    0.00326,
-    1
-   ],
-   [
     "metro",
     "vinegar~vinaigre_balsamique",
     0.034025,
@@ -33181,20 +32514,6 @@
     "walnuts~pistache",
     0.048436,
     0.077062,
-    1
-   ],
-   [
-    "adonis",
-    "walnuts",
-    0.0229,
-    0,
-    1
-   ],
-   [
-    "maxi",
-    "walnuts",
-    0.013216,
-    0,
     1
    ],
    [
@@ -33306,13 +32625,6 @@
     "provigo",
     "white_fish~tilapia",
     0.022046,
-    0,
-    1
-   ],
-   [
-    "superc",
-    "white_fish",
-    0.032673,
     0,
     1
    ],
@@ -34140,6 +33452,13 @@
    [
     "adonis",
     "almonds",
+    0.0249,
+    0,
+    0
+   ],
+   [
+    "adonis",
+    "almonds",
     0.02792,
     0.031913,
     1
@@ -34156,6 +33475,13 @@
     "apple",
     0.004399,
     0.005503,
+    1
+   ],
+   [
+    "kimphat",
+    "apple",
+    0.010792,
+    0.011601,
     1
    ],
    [
@@ -34355,6 +33681,13 @@
     0
    ],
    [
+    "kimphat",
+    "beef_steak~contre_filet",
+    0.028638,
+    0.035253,
+    1
+   ],
+   [
     "metro",
     "beef_steak~entrecote",
     0.026433,
@@ -34397,6 +33730,13 @@
     0
    ],
    [
+    "kimphat",
+    "beef_steak~surlonge",
+    0.019819,
+    0.029748,
+    1
+   ],
+   [
     "provigo",
     "beef_steak~surlonge",
     0.044092,
@@ -34423,6 +33763,13 @@
     0.039973,
     0.045289,
     0
+   ],
+   [
+    "kimphat",
+    "beef_steak",
+    0.019819,
+    0,
+    1
    ],
    [
     "superc",
@@ -34565,6 +33912,20 @@
     0
    ],
    [
+    "kimphat",
+    "bok_choy",
+    0.002821,
+    0.003351,
+    1
+   ],
+   [
+    "kimphat",
+    "bok_choy",
+    0.002822,
+    0.005489,
+    1
+   ],
+   [
     "adonis",
     "bread",
     0.006389,
@@ -34583,6 +33944,13 @@
     "breadcrumbs",
     0.009153,
     0.011039,
+    1
+   ],
+   [
+    "kimphat",
+    "bread",
+    0.011735,
+    0.01468,
     1
    ],
    [
@@ -34691,6 +34059,20 @@
     1
    ],
    [
+    "kimphat",
+    "broccoli",
+    0.002149,
+    0.003305,
+    1
+   ],
+   [
+    "kimphat",
+    "broccoli",
+    0.00216,
+    0,
+    1
+   ],
+   [
     "metro",
     "broccoli",
     0.008543,
@@ -34751,6 +34133,13 @@
     "brown_sugar",
     0.00279,
     0,
+    1
+   ],
+   [
+    "kimphat",
+    "buns",
+    0.003407,
+    0.005335,
     1
    ],
    [
@@ -34817,6 +34206,13 @@
     1
    ],
    [
+    "kimphat",
+    "cabbage",
+    0.006317,
+    0.008319,
+    1
+   ],
+   [
     "metro",
     "cabbage",
     0.00216,
@@ -34857,6 +34253,13 @@
     0.005853,
     0.007322,
     0
+   ],
+   [
+    "kimphat",
+    "carrot",
+    0.00108,
+    0.001521,
+    1
    ],
    [
     "metro",
@@ -34992,6 +34395,27 @@
     1
    ],
    [
+    "kimphat",
+    "chicken_drumstick",
+    0.003285,
+    0,
+    1
+   ],
+   [
+    "kimphat",
+    "chicken_drumstick",
+    0.003505,
+    0,
+    1
+   ],
+   [
+    "kimphat",
+    "chicken_drumstick",
+    0.005247,
+    0,
+    1
+   ],
+   [
     "adonis",
     "chicken_wing",
     0.029073,
@@ -35104,6 +34528,13 @@
     1
    ],
    [
+    "kimphat",
+    "cilantro",
+    0.012375,
+    0.018624,
+    1
+   ],
+   [
     "provigo",
     "coconut_milk",
     0.005155,
@@ -35137,6 +34568,20 @@
     0.02232,
     0.023927,
     1
+   ],
+   [
+    "kimphat",
+    "coconut",
+    0.008794,
+    0.011731,
+    1
+   ],
+   [
+    "adonis",
+    "coffee_ground",
+    0.0399,
+    0,
+    0
    ],
    [
     "iga",
@@ -35178,6 +34623,13 @@
     "crackers~craquelin",
     0.010884,
     0,
+    1
+   ],
+   [
+    "kimphat",
+    "crackers~craquelin",
+    0.007247,
+    0.009841,
     1
    ],
    [
@@ -35240,6 +34692,13 @@
     "adonis",
     "cream_35",
     0.023737,
+    0,
+    1
+   ],
+   [
+    "kimphat",
+    "cream_35",
+    0.01055,
     0,
     1
    ],
@@ -35356,6 +34815,13 @@
     0
    ],
    [
+    "kimphat",
+    "duck",
+    0.008942,
+    0.011043,
+    0
+   ],
+   [
     "metro",
     "duck",
     0.013205,
@@ -35391,6 +34857,13 @@
     1
    ],
    [
+    "kimphat",
+    "egg",
+    0.005448,
+    0.006358,
+    1
+   ],
+   [
     "adonis",
     "eggplant",
     0.004387,
@@ -35423,6 +34896,13 @@
     "english_muffin~bagel",
     0.016053,
     0.018975,
+    1
+   ],
+   [
+    "kimphat",
+    "english_muffin~bagel",
+    0.005546,
+    0,
     1
    ],
    [
@@ -35503,6 +34983,13 @@
     1
    ],
    [
+    "kimphat",
+    "frozen_fruit",
+    0.015533,
+    0.019975,
+    1
+   ],
+   [
     "superc",
     "frozen_fruit",
     0.00626,
@@ -35529,6 +35016,13 @@
     0.004062,
     0,
     0
+   ],
+   [
+    "kimphat",
+    "garlic",
+    0.013267,
+    0,
+    1
    ],
    [
     "superc",
@@ -35701,6 +35195,13 @@
    [
     "adonis",
     "ham",
+    0.0229,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "ham",
     0.0249,
     0.039516,
     1
@@ -35811,6 +35312,13 @@
     1
    ],
    [
+    "adonis",
+    "hummus",
+    0.01541,
+    0,
+    1
+   ],
+   [
     "iga",
     "hummus",
     0.019192,
@@ -35846,6 +35354,13 @@
     1
    ],
    [
+    "kimphat",
+    "jam~gelee",
+    0.00624,
+    0.008324,
+    1
+   ],
+   [
     "iga",
     "jam~marmelade",
     0.015641,
@@ -35863,6 +35378,13 @@
     "tradition",
     "juice",
     0.003519,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "kale~kale",
+    0.022024,
     0,
     1
    ],
@@ -35944,6 +35466,20 @@
     0
    ],
    [
+    "kimphat",
+    "lamb",
+    0.014286,
+    0.018715,
+    1
+   ],
+   [
+    "kimphat",
+    "lamb",
+    0.0235,
+    0.032313,
+    1
+   ],
+   [
     "metro",
     "lamb",
     0.024228,
@@ -35962,6 +35498,13 @@
     "lamb",
     0.024228,
     0,
+    1
+   ],
+   [
+    "kimphat",
+    "leek",
+    0.01596,
+    0.019966,
     1
    ],
    [
@@ -36011,6 +35554,13 @@
     "lettuce",
     0.006644,
     0.007754,
+    1
+   ],
+   [
+    "kimphat",
+    "lettuce",
+    0.002867,
+    0.004424,
     1
    ],
    [
@@ -36175,6 +35725,13 @@
     1
    ],
    [
+    "kimphat",
+    "melon~cantaloup",
+    0.003327,
+    0.003992,
+    1
+   ],
+   [
     "superc",
     "melon~cantaloup",
     0.003241,
@@ -36336,6 +35893,20 @@
     1
    ],
    [
+    "kimphat",
+    "mushroom",
+    0.003225,
+    0.003725,
+    1
+   ],
+   [
+    "kimphat",
+    "mushroom",
+    0.00798,
+    0.011978,
+    1
+   ],
+   [
     "maxi",
     "mushroom",
     0.008811,
@@ -36354,6 +35925,13 @@
     "mushroom",
     0.010881,
     0,
+    1
+   ],
+   [
+    "kimphat",
+    "mussels",
+    0.0055,
+    0.0066,
     1
    ],
    [
@@ -36457,7 +36035,21 @@
    [
     "adonis",
     "olives~olive_verte",
+    0.0149,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "olives~olive_verte",
     0.0189,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "olives~olive_verte",
+    0.0199,
     0,
     1
    ],
@@ -36465,6 +36057,13 @@
     "adonis",
     "olives",
     0.0229,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "olives",
+    0.0249,
     0,
     1
    ],
@@ -36546,6 +36145,13 @@
     1
    ],
    [
+    "kimphat",
+    "orange~clementine",
+    0.006349,
+    0,
+    1
+   ],
+   [
     "maxi",
     "orange~clementine",
     0.00275,
@@ -36606,6 +36212,13 @@
     "orange~orange",
     0.006604,
     0.007707,
+    1
+   ],
+   [
+    "kimphat",
+    "orange~orange",
+    0.003743,
+    0.004406,
     1
    ],
    [
@@ -36826,6 +36439,13 @@
     1
    ],
    [
+    "kimphat",
+    "peanuts",
+    0.006129,
+    0.009984,
+    1
+   ],
+   [
     "maxi",
     "peanuts",
     0.006667,
@@ -36854,6 +36474,13 @@
     1
    ],
    [
+    "kimphat",
+    "pear",
+    0.010792,
+    0.011601,
+    1
+   ],
+   [
     "maxi",
     "pear",
     0.005489,
@@ -36868,6 +36495,27 @@
     1
    ],
    [
+    "kimphat",
+    "peas~pois_mange_tout",
+    0.008708,
+    0.012122,
+    1
+   ],
+   [
+    "kimphat",
+    "peas~pois_mange_tout",
+    0.008774,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "pepperoni~capicollo",
+    0.0299,
+    0,
+    1
+   ],
+   [
     "iga",
     "pepperoni~capicollo",
     0.0349,
@@ -36878,6 +36526,20 @@
     "adonis",
     "pepperoni~mortadelle",
     0.0249,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "pepperoni~mortadelle",
+    0.0269,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "pepperoni~mortadelle",
+    0.034229,
     0,
     1
    ],
@@ -37029,6 +36691,13 @@
     1
    ],
    [
+    "kimphat",
+    "plantain",
+    0.002822,
+    0,
+    1
+   ],
+   [
     "maxi",
     "plantain",
     0.004343,
@@ -37054,6 +36723,13 @@
     "pomegranate",
     0.030973,
     0.035402,
+    1
+   ],
+   [
+    "kimphat",
+    "pomegranate",
+    0.00444,
+    0.004995,
     1
    ],
    [
@@ -37176,6 +36852,20 @@
     1
    ],
    [
+    "kimphat",
+    "pork_ribs",
+    0.005688,
+    0,
+    1
+   ],
+   [
+    "kimphat",
+    "pork_ribs",
+    0.005908,
+    0,
+    1
+   ],
+   [
     "metro",
     "pork_ribs",
     0.020574,
@@ -37204,6 +36894,20 @@
     1
    ],
    [
+    "kimphat",
+    "pork_shoulder",
+    0.00571,
+    0.006589,
+    1
+   ],
+   [
+    "kimphat",
+    "pork_shoulder",
+    0.00593,
+    0.009897,
+    1
+   ],
+   [
     "metro",
     "pork_shoulder",
     0.011001,
@@ -37221,6 +36925,13 @@
     "bonichoix",
     "pork_tenderloin",
     0.01541,
+    0,
+    1
+   ],
+   [
+    "kimphat",
+    "pork_tenderloin",
+    0.009899,
     0,
     1
    ],
@@ -37291,6 +37002,13 @@
     "adonis",
     "prosciutto",
     0.0249,
+    0,
+    1
+   ],
+   [
+    "adonis",
+    "prosciutto",
+    0.0429,
     0,
     1
    ],
@@ -37435,10 +37153,24 @@
     1
    ],
    [
+    "kimphat",
+    "rice_noodle~nouille_de_riz",
+    0.004488,
+    0,
+    1
+   ],
+   [
     "superc",
     "rice_noodle~nouille_de_riz",
     0.004375,
     0.006226,
+    1
+   ],
+   [
+    "kimphat",
+    "rice_noodle~nouille_ramen",
+    0.006229,
+    0.014563,
     1
    ],
    [
@@ -37449,10 +37181,38 @@
     1
    ],
    [
+    "kimphat",
+    "rice_noodle",
+    0.004604,
+    0.006367,
+    1
+   ],
+   [
+    "kimphat",
+    "rice_noodle",
+    0.009055,
+    0.012695,
+    1
+   ],
+   [
+    "kimphat",
+    "rice_noodle",
+    0.009779,
+    0.012234,
+    1
+   ],
+   [
     "adonis",
     "rice",
     0.004076,
     0.004406,
+    1
+   ],
+   [
+    "kimphat",
+    "rice",
+    0.002866,
+    0.003333,
     1
    ],
    [
@@ -37589,6 +37349,13 @@
     1
    ],
    [
+    "kimphat",
+    "salmon",
+    0.026433,
+    0,
+    1
+   ],
+   [
     "maxi",
     "salmon",
     0.040449,
@@ -37663,6 +37430,13 @@
     "sardine~sardine",
     0.017615,
     0.019817,
+    1
+   ],
+   [
+    "kimphat",
+    "sardine~sardine",
+    0.008796,
+    0,
     1
    ],
    [
@@ -37764,6 +37538,13 @@
     1
    ],
    [
+    "kimphat",
+    "scallop",
+    0.019802,
+    0.026416,
+    1
+   ],
+   [
     "provigo",
     "scallop",
     0.076667,
@@ -37775,6 +37556,13 @@
     "seafood_mix",
     0.019971,
     0.022827,
+    1
+   ],
+   [
+    "kimphat",
+    "seeds~graine_de_sesame",
+    0.00999,
+    0.011988,
     1
    ],
    [
@@ -37852,6 +37640,27 @@
     "shrimp",
     0.038429,
     0,
+    1
+   ],
+   [
+    "kimphat",
+    "shrimp",
+    0.017615,
+    0.02644,
+    0
+   ],
+   [
+    "kimphat",
+    "shrimp",
+    0.020967,
+    0.027635,
+    1
+   ],
+   [
+    "kimphat",
+    "shrimp",
+    0.02495,
+    0.033233,
     1
    ],
    [
@@ -37988,6 +37797,27 @@
     1
    ],
    [
+    "kimphat",
+    "soy_sauce",
+    0.002055,
+    0.0032,
+    0
+   ],
+   [
+    "kimphat",
+    "soy_sauce",
+    0.002898,
+    0.003985,
+    1
+   ],
+   [
+    "kimphat",
+    "soy_sauce",
+    0.006197,
+    0.008267,
+    1
+   ],
+   [
     "superc",
     "squash~courge_musquee",
     0.003285,
@@ -38044,6 +37874,13 @@
     1
    ],
    [
+    "kimphat",
+    "sugar",
+    0.00135,
+    0.001901,
+    1
+   ],
+   [
     "maxi",
     "sugar",
     0.00144,
@@ -38079,6 +37916,13 @@
     1
    ],
    [
+    "adonis",
+    "swiss~oka",
+    0.0299,
+    0,
+    1
+   ],
+   [
     "iga",
     "swiss~oka",
     0.0349,
@@ -38110,6 +37954,13 @@
     "superc",
     "swiss~raclette",
     0.033333,
+    0,
+    1
+   ],
+   [
+    "kimphat",
+    "tofu",
+    0.002681,
     0,
     1
    ],
@@ -38205,6 +38056,13 @@
     1
    ],
    [
+    "adonis",
+    "tortilla~pita",
+    0.005733,
+    0,
+    1
+   ],
+   [
     "superc",
     "tortilla~tortilla",
     0.007268,
@@ -38216,6 +38074,13 @@
     "tuna_can",
     0.011706,
     0,
+    1
+   ],
+   [
+    "kimphat",
+    "tuna_can",
+    0.007253,
+    0.008798,
     1
    ],
    [
@@ -38287,6 +38152,13 @@
     0.003257,
     0.004342,
     1
+   ],
+   [
+    "adonis",
+    "walnuts~noix_de_cajou",
+    0.0349,
+    0,
+    0
    ],
    [
     "maxi",
@@ -38401,6 +38273,27 @@
     1
    ],
    [
+    "kimphat",
+    "white_fish~tilapia",
+    0.008587,
+    0.011893,
+    1
+   ],
+   [
+    "kimphat",
+    "white_fish~tilapia",
+    0.012103,
+    0.013204,
+    1
+   ],
+   [
+    "kimphat",
+    "white_fish~tilapia",
+    0.017615,
+    0.019817,
+    1
+   ],
+   [
     "superc",
     "white_fish~tilapia",
     0.005875,
@@ -38506,6 +38399,13 @@
     1
    ],
    [
+    "kimphat",
+    "wine~vin",
+    0.003317,
+    0.004985,
+    1
+   ],
+   [
     "maxi",
     "wine~vin",
     0.01,
@@ -38545,6 +38445,13 @@
     "wine~vin",
     0.014,
     0.014994,
+    1
+   ],
+   [
+    "kimphat",
+    "wonton",
+    0.008767,
+    0,
     1
    ],
    [
@@ -38611,6 +38518,13 @@
     1
    ],
    [
+    "kimphat",
+    "yogurt",
+    0.004992,
+    0.006659,
+    1
+   ],
+   [
     "superc",
     "yogurt",
     0.005145,
@@ -38628,6 +38542,211 @@
     "adonis",
     "zucchini",
     0.005489,
+    0,
+    1
+   ]
+  ],
+  "2026-12-25": [
+   [
+    "walmart",
+    "apple",
+    0.004365,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "bacon",
+    0.010587,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "brie",
+    0.028457,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "broccoli",
+    0.011676,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.014179,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chocolate",
+    0.0497,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chocolate",
+    0.063578,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chocolate",
+    0.089551,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cream_35",
+    0.05588,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cream_cheese",
+    0.016646,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cucumber",
+    0.0048,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "dressing",
+    0.007624,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "egg",
+    0.013576,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "grape",
+    0.008774,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "milk",
+    0.002218,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "orange_juice",
+    0.003186,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "orange~orange",
+    0.00439,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "pepperoni~pepperoni",
+    0.01994,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "pepperoni~salami",
+    0.0598,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "pork_loin",
+    0.006548,
+    0,
+    0
+   ],
+   [
+    "walmart",
+    "prosciutto",
+    0.0598,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "rice",
+    0.01068,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "salmon",
+    0.039969,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "soy_milk~lait_amande",
+    0.002208,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "soy_milk~lait_avoine",
+    0.002208,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "tomato_sauce",
+    0.003188,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "tortilla~tortilla",
+    0.007,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "yogurt",
+    0.004967,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "yogurt",
+    0.00694,
     0,
     1
    ]
