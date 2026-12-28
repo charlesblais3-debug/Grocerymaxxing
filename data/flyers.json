@@ -1,4 +1,4 @@
-{"fetchedAt":"2026-12-26T16:27:44.538Z","source":"Flipp","regions":{
+{"fetchedAt":"2026-12-28T18:12:47.863Z","source":"Flipp","regions":{
  "montreal": {
   "label": "Montréal",
   "postal": "H2X",
@@ -7,7 +7,7 @@
    "8277957",
    "8288792",
    "8286940",
-   "8291421",
+   "8234425",
    "8275403",
    "8288598",
    "8286664",
@@ -23,7 +23,6 @@
    "8269190",
    "8285647",
    "8284007",
-   "8234425",
    "8232800"
   ]
  },
@@ -35,7 +34,8 @@
    "8277957",
    "8288792",
    "8286940",
-   "8291421",
+   "8285653",
+   "8234425",
    "8275403",
    "8288598",
    "8286664",
@@ -50,9 +50,7 @@
    "8294935",
    "8269190",
    "8284007",
-   "8234425",
-   "8232800",
-   "8285653"
+   "8232800"
   ]
  },
  "rive-sud": {
@@ -63,7 +61,8 @@
    "8277957",
    "8288792",
    "8286940",
-   "8291421",
+   "8285653",
+   "8234425",
    "8275403",
    "8288598",
    "8286664",
@@ -77,9 +76,7 @@
    "8294935",
    "8269190",
    "8284007",
-   "8234425",
-   "8232800",
-   "8285653"
+   "8232800"
   ]
  },
  "quebec": {
@@ -89,7 +86,7 @@
    "8253904",
    "8277957",
    "8288792",
-   "8291421",
+   "8234425",
    "8275403",
    "8286664",
    "8281118",
@@ -101,7 +98,6 @@
    "8269190",
    "8285651",
    "8284007",
-   "8234425",
    "8232800"
   ]
  },
@@ -111,7 +107,7 @@
   "flyers": [
    "8253904",
    "8277957",
-   "8291421",
+   "8234425",
    "8275403",
    "8288598",
    "8286664",
@@ -121,7 +117,6 @@
    "8288822",
    "8269190",
    "8285651",
-   "8234425",
    "8232800"
   ]
  },
@@ -132,7 +127,7 @@
    "8253904",
    "8277957",
    "8288792",
-   "8291421",
+   "8234425",
    "8275403",
    "8288598",
    "8281119",
@@ -144,7 +139,6 @@
    "8294933",
    "8269190",
    "8285651",
-   "8234425",
    "8232800"
   ]
  },
@@ -153,7 +147,7 @@
   "postal": "G9A",
   "flyers": [
    "8277957",
-   "8291421",
+   "8234425",
    "8275403",
    "8286664",
    "8281118",
@@ -163,7 +157,6 @@
    "8288822",
    "8269190",
    "8285651",
-   "8234425",
    "8232800"
   ]
  },
@@ -173,7 +166,7 @@
   "flyers": [
    "8253904",
    "8277957",
-   "8291421",
+   "8234425",
    "8275403",
    "8286664",
    "8281118",
@@ -183,7 +176,6 @@
    "8288822",
    "8269190",
    "8285649",
-   "8234425",
    "8232800"
   ]
  }
@@ -4088,21 +4080,6 @@
 {"id":"1062778910","name":"FROMAGE OKA | Cheese","brand":"OKA","desc":"26.43/kg","price":11.99,"post":"/lb","img":"https://f.wishabi.net/page_items/444353260/1797876248/extra_large.jpg","from":"2026-12-26T00:00:00-05:00","to":"2027-01-03T23:59:59-05:00","food":1,"d":1},
 {"id":"1062778916","name":"BACON PRINCE","brand":"Prince","desc":"500g","price":4.99,"img":"https://f.wishabi.net/page_items/444353274/1797876240/extra_large.jpg","from":"2026-12-26T00:00:00-05:00","to":"2027-01-03T23:59:59-05:00","food":1,"d":1},
 {"id":"1062778892","name":"CÔTES LEVÉES DE PORC FRAIS | Fresh Pork Spareribs","desc":"6.59/kg","price":2.99,"post":"/lb","img":"https://f.wishabi.net/page_items/444353234/1797876242/extra_large.jpg","from":"2026-12-26T00:00:00-05:00","to":"2027-01-03T23:59:59-05:00","food":1,"d":1}
-]},
-"8291421":{"head":{"id":"8291421","store":"costco","merchant":"Costco","name":"Costco Grocery","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries"},"items":[
-{"id":"1062776471","name":"Flocons d'avoine germée 2,27 kg de One Degree Organics","brand":"Flocons","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Biologique • Sans gluten • Sans glyphosate • Kascher • Certifiés végétaliens • Sans OGM • Germé • 100 % retraçable jusqu'à la ferme","price":13.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354280/1797872906/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776468","name":"Doritos - Croustilles de tortilla au fromage nacho, 730 g","brand":"Doritos","desc":"S'applique aux commandes passées du 07/12/26 au 24/12/26. • 0 gras trans • Sans gluten","price":8.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354279/1797872905/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776606","name":"Quaker - Gruau rapide, 2 × 2,58 kg","brand":"Quaker","desc":"S'applique aux commandes passées du 21/12/26 au 03/01/27. • 2 × 2,58 kg","price":11.49,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354305/1797872905/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776562","name":"Café instantané Nescafé, Mélange riche, 475 g","brand":"Nescafé","desc":"S'applique aux commandes passées du 21/12/26 au 27/12/26. • Café instantané Riche • provenant de sources responsables • riche et délicieux avec un arôme savoureux • délicieux : café pur à 100 % • ajou","price":15.49,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354299/1797872900/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776588","name":"Céréales au miel et aux noix Cheerios, 1,51 kg","brand":"General Mills","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Aromatisé naturellement • Sans colorants ni arômes artificiels • Fait avec du miel véritable","price":9.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354294/1797872908/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776490","name":"Splenda - Édulcorant sans calories en sachets, paquet de 1,000","brand":"Splenda","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Sans calories • Succédané du sucre (ersatz) • Sucre aliments et boisson","price":24.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354266/1797872899/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776522","name":"Thon pâle entier Rio Mare, dans l'huile d'olive, 4 × 160 g","brand":"Rio Mare","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Thon pâle entier • Dans l'huile d'olive • 4 × 160 g • Produit d'Italie","price":14.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354338/1797872903/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776535","name":"Yupik - Graines de sésame décortiquées, 2 kg","brand":"Yupik","desc":"S'applique aux commandes passées du 21/12/26 au 03/01/27. • Graines de sésame décortiquées • Sans coquilles • Arômes de noix et de crème ​​​​​​​• Source de fibres et de fer • Texture croquante","price":10.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354364/1797872905/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776537","name":"Gutsy - Bières de gingembre - Coffret mixte biologique, 355 ml (12 fl oz) × 48 canettes","brand":"Gutsy","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Les trois bières de gingembre de Gutsy (Originale, Mojito & Goyave) • Faible en sucre • Certifié biologique • Rempli d'enzymes digestives, d","price":99.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354366/1797872907/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776586","name":"Kewpie - Mayonnaise japonaise, 710 mL","brand":"Kewpie","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Sans gluten • Cachère • 710 mL","price":9.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354323/1797872900/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776600","name":"Tetley - Thé orange pekoe, Paquet de 1 100 sachets","brand":"Tetley","desc":"S'applique aux commandes passées du 21/12/26 au 03/01/27. • 2,5 kg","price":32.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354326/1797872903/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776517","name":"Greenhouse - Ginger Defence Shots d'immunite biologiques, 48 × 60 mL","brand":"Greenhouse","desc":"S'applique aux commandes passées du 21/12/26 au 31/01/27. • Biologique, Casher • Pour l'immunité • Propriétés antibactériennes, antivirales et anti-inflammatoires • Emballé de manière durable dans une","price":79.99,"pre":"Prix en ligne","post":"48 unités","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354334/1797872900/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1},
-{"id":"1062776569","name":"Craquelins biologiques Mary's, craquelins originaux, 566 g","brand":"Mary's","desc":"S'applique aux commandes passées du 21/12/26 au 17/01/27. • Craquelins biologiques • Sans gluten • Végétalien • Sans OGM","price":8.99,"pre":"Prix en ligne","story":"Prix en ligne","img":"https://f.wishabi.net/page_items/444354300/1797872901/extra_large.jpg","from":"2026-12-21T00:00:00-05:00","to":"2026-12-27T23:59:59-05:00","food":1,"d":1}
 ]},
 "8293046":{"head":{"id":"8293046","store":"kimphat","merchant":"Kim Phat","name":"Circulaire Hebdomadaire","from":"2026-12-24T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","general":true,"cats":"All Flyers,Groceries"},"items":[
 {"id":"1063024396","name":"BAGELS","desc":"(SÉSAME/TOUT GARNI) FANCY POKKET 540 G - 6 UN. 3,49/CH","price":5.99,"pre":"2 POUR","img":"https://f.wishabi.net/page_items/444446426/1797984701/extra_large.jpg","from":"2026-12-24T00:00:00-05:00","to":"2026-12-30T23:59:59-05:00","food":1,"d":1},
