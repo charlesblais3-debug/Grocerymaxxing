@@ -1,12 +1,12 @@
-# Last data run — 2026-12-29 18:03 UTC (schedule)
+# Last data run — 2026-12-30 21:41 UTC (schedule)
     flyer listing keys: id,flyer_run_id,flyer_type_id,valid_from,valid_to,available_from,available_to,premium,width,height,priority,analytics_payload,name,merchant,merchant_id,path,categories,resolutions,postal_code,locale,language,relationship,resolutions_csv,categories_csv,thumbnail_url,thumbnail_hashed_key,updated_at,web_indexed,seed,featured_items,is_store_select,merchant_logo,timezone
     flyer item sample: {"id":1057971679,"flyer_id":8253904,"name":"PLATEAU DE POULET FRIT, GRAND : 12 PORTIONS","display_type":1,"brand":null,"left":28206.89,"bottom":-1420.36,"right":28623.92,"top":-1366.77,"cutout_image_url":"http://f.wishabi.net/page_items/442344394/1796072098/extra_large.jpg","valid_from":"2026-11-26T00:00:00-05:00","valid_to":"2027-06-30T23:59:59-04:00","page_destination":null,"discount":null,"available_to":"2027-06-30T23:59:59-04:00","video_url":null,"price":"75.0","print_id":"21743067_EA","short_name":null,"text_areas":[]}
-    item detail sample: {"id":1062024212,"flyer_id":8285631,"name":"CANTALOUP O MELON MIEL | CANTALOUPE OR HONEYDEW","display_type":1,"brand":null,"left":3470.41,"bottom":-1913.06,"right":3745.89,"top":-1593.38,"cutout_image_url":"http://f.wishabi.net/page_items/444028558/1797858398/extra_large.jpg","valid_from":"2026-12-31T00:00:00-05:00","valid_to":"2027-01-06T23:59:59-05:00","description":"cantaloup importé du Guatemala, Cat. No 1, gr 12 ou melon miel importé du Mexique et/ou du Brésil, gr 8 cantaloupe or honeydew\nreg. de 4,99 à 5,99","pre_price_text":null,"price_text":null,"sale_story":null,"in_store_only":false,"disclaimer_text":null,"sku":"FL873-19","review_count":0,"category":"","current_price_range":null,"original_price_range":null,"timezone":-300,"related_items":[],"shipping_info_title":"","dollars_off":null,"percent_off":null,"show_details":true,"ttm_url":null,"ttm_label":"Achetez Maintenant","merchant":"Super C","merchant_id":2585,"image_url":"http://f.wishabi.net/page_pdf_images/24697293/374e45aa-f993-11f1-94ba-feb3060ea60c/x_large","merchant_logo":"http://images.wishabi.net/merchants/2585/1399409777/medium","current_price":"4.99","original_price":null,"flyer_disclaimer_text":"","flyer_valid_from":"2026-12-31T00:00:00-05:00","flyer_valid_to":"2027-01-06T23:59:59-05:00","review_average_rating":null,"shipping_info":{"tag_line":"","details_url":""},"return_info":{"tag_line":"","details_url":
-    item detail sample: {"id":1062023992,"flyer_id":8285631,"name":"FRUITS SELECTION | SELECTION, LIFE SMART FRUITS","display_type":1,"brand":null,"left":2589.68,"bottom":-915.36,"right":2875.8,"top":-607.84,"cutout_image_url":"http://f.wishabi.net/page_items/444028525/1797858358/extra_large.jpg","valid_from":"2026-12-31T00:00:00-05:00","valid_to":"2027-01-06T23:59:59-05:00","description":"Mieux‑être, 796 ml, choix varié\nreg. 3,79","pre_price_text":null,"price_text":null,"sale_story":null,"in_store_only":false,"disclaimer_text":null,"sku":"726-71","review_count":0,"category":"","current_price_range":null,"original_price_range":null,"timezone":-300,"related_items":[],"shipping_info_title":"","dollars_off":null,"percent_off":null,"show_details":true,"ttm_url":null,"ttm_label":"Achetez Maintenant","merchant":"Super C","merchant_id":2585,"image_url":"http://f.wishabi.net/page_pdf_images/24697292/3b215d02-f993-11f1-9e22-7ad9d9c659ff/x_large","merchant_logo":"http://images.wishabi.net/merchants/2585/1399409777/medium","current_price":"2.99","original_price":null,"flyer_disclaimer_text":"","flyer_valid_from":"2026-12-31T00:00:00-05:00","flyer_valid_to":"2027-01-06T23:59:59-05:00","review_average_rating":null,"shipping_info":{"tag_line":"","details_url":""},"return_info":{"tag_line":"","details_url":""},"review_samples":[],"reviews_most_recent":[],"specs":[],"features":[],"media":[]}
-    item detail sample: {"id":1062024316,"flyer_id":8285631,"name":"LAITUE ICEBERG | ICEBERG LETTUCE","display_type":1,"brand":null,"left":3466.3,"bottom":-1277.42,"right":4027.73,"top":-907.3,"cutout_image_url":"http://f.wishabi.net/page_items/444028567/1797858406/extra_large.jpg","valid_from":"2026-12-31T00:00:00-05:00","valid_to":"2027-01-06T23:59:59-05:00","description":"produit des E.-U. et/ou importée du Mexique. Cat. No 1, gr 24\nreg. 3,49","pre_price_text":null,"price_text":null,"sale_story":null,"in_store_only":false,"disclaimer_text":null,"sku":"FL873-16","review_count":0,"category":"","current_price_range":null,"original_price_range":null,"timezone":-300,"related_items":[],"shipping_info_title":"","dollars_off":null,"percent_off":null,"show_details":true,"ttm_url":null,"ttm_label":"Achetez Maintenant","merchant":"Super C","merchant_id":2585,"image_url":"http://f.wishabi.net/page_items/444028567/1797858406/extra_large.jpg","merchant_logo":"http://images.wishabi.net/merchants/2585/1399409777/medium","current_price":"2.99","original_price":null,"flyer_disclaimer_text":"","flyer_valid_from":"2026-12-31T00:00:00-05:00","flyer_valid_to":"2027-01-06T23:59:59-05:00","review_average_rating":null,"shipping_info":{"tag_line":"","details_url":""},"return_info":{"tag_line":"","details_url":""},"review_samples":[],"reviews_most_recent":[],"specs":[],"features":[],"media":[]}
+    item detail sample: {"id":1064254186,"flyer_id":8275403,"name":"Légumes surgelés Valley Selections de Géant Vert","display_type":1,"brand":"Green Giant","left":5712.11,"bottom":-861.45,"right":6414.47,"top":-458.67,"cutout_image_url":"http://f.wishabi.net/page_items/444848094/1798641067/extra_large.jpg","valid_from":"2026-12-25T00:00:00-05:00","valid_to":"2026-12-30T23:59:59-05:00","description":"Chac. Variétés sélectionnées. 400 - 500 g. N° 30358211.","pre_price_text":null,"price_text":null,"sale_story":null,"in_store_only":false,"disclaimer_text":null,"sku":"6000196916415","review_count":0,"category":"","current_price_range":null,"original_price_range":null,"timezone":-300,"related_items":[],"shipping_info_title":"","dollars_off":null,"percent_off":null,"show_details":true,"ttm_url":"https://www.walmart.ca/fr/ip/6000196916415?cmpid=DF_CA_82113_Q6O7BEZUKO&utm_id=DF_CA_82113_Q6O7BEZUKO&utm_medium=digital_flyer&utm_source=distribution&utm_campaign=grocery","ttm_label":"Achetez maintenant","merchant":"Walmart","merchant_id":234,"image_url":"http://f.wishabi.net/page_pdf_images/24741927/b31b8f36-045a-11f2-95cd-9a2d2bb8bffd/x_large","merchant_logo":"http://images.wishabi.net/merchants/a7eb5594-2720-498c-adb7-2a8be6747444/mini_magick20240912-1-epcxmu.png","current_price":"2.83","original_price":null,"flyer_disclaimer_text":"","flyer_valid_from":"2026-12-25T00:00:00-05:00","flyer_valid_to":"2026-12-30T2
+    item detail sample: {"id":1062040912,"flyer_id":8285487,"name":"Granola Love Crunch","display_type":1,"brand":"Love Crunch","left":5206.69,"bottom":-2185.03,"right":5334.1,"top":-2016.61,"cutout_image_url":"http://f.wishabi.net/page_items/444042455/1798537153/extra_large.jpg","valid_from":"2026-12-31T00:00:00-05:00","valid_to":"2027-01-27T23:59:59-05:00","description":null,"pre_price_text":null,"price_text":null,"sale_story":"Chute de prix","in_store_only":false,"disclaimer_text":null,"sku":"5ZZGHNRX9MPU","review_count":0,"category":"","current_price_range":null,"original_price_range":null,"timezone":-300,"related_items":[],"shipping_info_title":" ","dollars_off":1,"percent_off":14,"show_details":true,"ttm_url":"https://www.walmart.ca/fr/ip/Love-Crunch-Organic-Strawberry-Cheesecake-Gluten-Free-Granola-284g-Pouch/5ZZGHNRX9MPU?cmpid=DF_CA_82443_F6VLBKJEQ7&utm_id=DF_CA_82443_F6VLBKJEQ7&utm_medium=digital_flyer&utm_source=distribution&utm_campaign=new_year_new_you","ttm_label":"Achetez maintenant","merchant":"Walmart","merchant_id":234,"image_url":"http://f.wishabi.net/page_items/444042455/1798537153/extra_large.jpg","merchant_logo":"http://images.wishabi.net/merchants/a7eb5594-2720-498c-adb7-2a8be6747444/mini_magick20240912-1-epcxmu.png","current_price":"5.97","original_price":null,"flyer_disclaimer_text":"","flyer_valid_from":"2026-12-31T00:00:00-05:00","flyer_valid_to":"2027-01-27T23:59:59-05:00","
+    item detail sample: {"id":1062040925,"flyer_id":8285487,"name":"Granola Kashi aux bleuets et aux amandes avec prébiotiques, probiotiques et fibres","display_type":1,"brand":"Kashi","left":4953.93,"bottom":-2533.17,"right":5438.55,"top":-2345.52,"cutout_image_url":"http://f.wishabi.net/page_items/444042458/1798537155/extra_large.jpg","valid_from":"2026-12-31T00:00:00-05:00","valid_to":"2027-01-27T23:59:59-05:00","description":null,"pre_price_text":null,"price_text":null,"sale_story":"Chute de prix","in_store_only":false,"disclaimer_text":null,"sku":"79LLNIQOJ207","review_count":0,"category":"","current_price_range":null,"original_price_range":null,"timezone":-300,"related_items":[],"shipping_info_title":" ","dollars_off":1,"percent_off":17,"show_details":true,"ttm_url":"https://www.walmart.ca/fr/ip/Kashi-Gut-Happy-Blueberry-Almond-Granola-227-g/79LLNIQOJ207?cmpid=DF_CA_82443_F6VLBKJEQ7&utm_id=DF_CA_82443_F6VLBKJEQ7&utm_medium=digital_flyer&utm_source=distribution&utm_campaign=new_year_new_you","ttm_label":"Achetez maintenant","merchant":"Walmart","merchant_id":234,"image_url":"http://f.wishabi.net/page_items/444042458/1798537155/extra_large.jpg","merchant_logo":"http://images.wishabi.net/merchants/a7eb5594-2720-498c-adb7-2a8be6747444/mini_magick20240912-1-epcxmu.png","current_price":"4.97","original_price":null,"flyer_disclaimer_text":"","flyer_valid_from":"2026-12-31T00:00:00-05:00","flyer_valid_t
 ## Flyers
 
-44 flyers, 7159 priced items, 8/8 regions. Item details: 785 fetched, 0 failed, 0 left for next run.
+48 flyers, 7326 priced items, 8/8 regions. Item details: 146 fetched, 0 failed, 0 left for next run.
 
 | store | valid | items |
 |---|---|---|
@@ -21,6 +21,7 @@
 | Super C | 2026-12-24 → 2026-12-30 | 209 |
 | Marché Richelieu | 2026-12-24 → 2026-12-30 | 54 |
 | Marché Bonichoix | 2026-12-24 → 2026-12-30 | 48 |
+| Walmart | 2026-12-31 → 2027-01-27 | 16 |
 | Super C | 2026-12-31 → 2027-01-06 | 192 |
 | Super C | 2026-12-31 → 2027-01-06 | 210 |
 | IGA | 2026-12-24 → 2026-12-30 | 337 |
@@ -29,8 +30,6 @@
 | IGA | 2026-12-24 → 2026-12-30 | 348 |
 | Metro | 2026-12-31 → 2027-01-06 | 292 |
 | Les Marchés Tradition | 2026-12-24 → 2026-12-30 | 56 |
-| Mayrand | 2026-12-23 → 2026-12-29 | 31 |
-| Provigo | 2026-12-26 → 2026-12-29 | 130 |
 | Maxi | 2026-12-24 → 2026-12-30 | 195 |
 | Maxi | 2026-12-24 → 2026-12-30 | 211 |
 | Maxi | 2026-12-24 → 2026-12-30 | 249 |
@@ -42,11 +41,13 @@
 | Marché Richelieu | 2026-12-31 → 2027-01-06 | 47 |
 | Supermarche PA | 2026-12-26 → 2027-01-03 | 47 |
 | Kim Phat | 2026-12-24 → 2026-12-30 | 95 |
+| Walmart | 2026-12-31 → 2027-01-06 | 61 |
 | Les Marchés Tradition | 2026-12-31 → 2027-01-06 | 45 |
 | IGA | 2026-12-31 → 2027-01-06 | 309 |
 | IGA | 2026-12-31 → 2027-01-06 | 321 |
 | IGA | 2026-12-31 → 2027-01-06 | 309 |
 | IGA | 2026-12-31 → 2027-01-06 | 321 |
+| Mayrand | 2026-12-30 → 2027-01-05 | 35 |
 | T&T Supermarket | 2026-12-25 → 2026-12-31 | 26 |
 | T&T Supermarket | 2026-12-25 → 2026-12-31 | 36 |
 | Provigo | 2026-12-30 → 2027-01-06 | 129 |
@@ -54,5 +55,8 @@
 | Maxi | 2026-12-31 → 2027-01-06 | 247 |
 | Maxi | 2026-12-31 → 2027-01-06 | 264 |
 | Adonis | 2026-12-31 → 2027-01-06 | 196 |
+| Walmart | 2026-12-31 → 2027-01-06 | 107 |
+| Walmart | 2026-12-31 → 2027-01-06 | 93 |
+| Costco | 2026-12-30 → 2027-01-03 | 16 |
 
 

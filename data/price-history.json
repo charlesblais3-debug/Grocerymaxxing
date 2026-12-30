@@ -33546,6 +33546,13 @@
     1
    ],
    [
+    "walmart",
+    "frozen_veg",
+    0.006289,
+    0,
+    1
+   ],
+   [
     "tnt",
     "granola~cereale",
     0.01625,
@@ -34404,6 +34411,13 @@
   ],
   "2026-12-30": [
    [
+    "mayrand",
+    "apple",
+    0.002201,
+    0.002751,
+    1
+   ],
+   [
     "provigo",
     "apple",
     0.006614,
@@ -34411,10 +34425,24 @@
     1
    ],
    [
+    "mayrand",
+    "avocado",
+    0.002931,
+    0.005871,
+    1
+   ],
+   [
     "provigo",
     "avocado",
     0.003529,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "bacon",
+    0.04398,
+    0.055987,
     1
    ],
    [
@@ -34432,10 +34460,31 @@
     0
    ],
    [
+    "mayrand",
+    "bell_pepper",
+    0.000877,
+    0.001318,
+    1
+   ],
+   [
+    "mayrand",
+    "bell_pepper",
+    0.005542,
+    0.00971,
+    1
+   ],
+   [
     "provigo",
     "blueberry",
     0.014697,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "bread",
+    0.004986,
+    0.007559,
     1
    ],
    [
@@ -34460,10 +34509,38 @@
     1
    ],
    [
+    "mayrand",
+    "butter",
+    0.012093,
+    0.015394,
+    1
+   ],
+   [
+    "costco",
+    "buttermilk",
+    0.046217,
+    0,
+    1
+   ],
+   [
     "provigo",
     "butter",
     0.014317,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "cheddar",
+    0.017156,
+    0.025906,
+    1
+   ],
+   [
+    "mayrand",
+    "chicken_breast",
+    0.011001,
+    0.017745,
     1
    ],
    [
@@ -34474,6 +34551,13 @@
     1
    ],
    [
+    "mayrand",
+    "chips",
+    0.01165,
+    0.013316,
+    1
+   ],
+   [
     "provigo",
     "chips",
     0.009091,
@@ -34481,9 +34565,44 @@
     1
    ],
    [
+    "costco",
+    "coffee_ground",
+    0.024257,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "coffee_ground",
+    0.052911,
+    0,
+    0
+   ],
+   [
+    "mayrand",
+    "coffee_ground",
+    0.020954,
+    0.026716,
+    0
+   ],
+   [
+    "mayrand",
+    "crab",
+    0.094059,
+    0.117574,
+    1
+   ],
+   [
     "provigo",
     "crab",
     0.039683,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "crackers~craquelin",
+    0.015883,
     0,
     1
    ],
@@ -34495,9 +34614,23 @@
     1
    ],
    [
+    "mayrand",
+    "egg",
+    0.005752,
+    0,
+    1
+   ],
+   [
     "provigo",
     "english_muffin~bagel",
     0.00731,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "granola~cereale",
+    0.008056,
     0,
     1
    ],
@@ -34509,9 +34642,37 @@
     1
    ],
    [
+    "mayrand",
+    "jam",
+    0.016277,
+    0.023048,
+    1
+   ],
+   [
+    "costco",
+    "ketchup",
+    0.006661,
+    0,
+    1
+   ],
+   [
     "provigo",
     "lamb",
     0.026455,
+    0,
+    1
+   ],
+   [
+    "mayrand",
+    "lemon",
+    0.002199,
+    0.00367,
+    1
+   ],
+   [
+    "mayrand",
+    "lemon",
+    0.005502,
     0,
     1
    ],
@@ -34523,10 +34684,24 @@
     1
    ],
    [
+    "mayrand",
+    "lettuce",
+    0.004422,
+    0.005532,
+    1
+   ],
+   [
     "provigo",
     "lettuce",
     0.003704,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "lobster",
+    0.074934,
+    0.105507,
     1
    ],
    [
@@ -34540,6 +34715,13 @@
     "provigo",
     "marshmallow",
     0.010725,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "mayo",
+    0.015294,
     0,
     1
    ],
@@ -34565,9 +34747,44 @@
     1
    ],
    [
+    "mayrand",
+    "nutella",
+    0.007475,
+    0.011227,
+    0
+   ],
+   [
+    "costco",
+    "oats",
+    0.004453,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "oats",
+    0.006163,
+    0,
+    1
+   ],
+   [
+    "mayrand",
+    "onion",
+    0.000877,
+    0.001318,
+    1
+   ],
+   [
     "provigo",
     "orange~clementine",
     0.006063,
+    0,
+    1
+   ],
+   [
+    "costco",
+    "orange~orange",
+    0.013196,
     0,
     1
    ],
@@ -34579,10 +34796,31 @@
     1
    ],
    [
+    "mayrand",
+    "pasta~gnocchi",
+    0.007327,
+    0.009063,
+    0
+   ],
+   [
+    "mayrand",
+    "pasta~ravioli",
+    0.007327,
+    0.009063,
+    0
+   ],
+   [
     "provigo",
     "peach~abricot",
     0.011023,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "pork_tenderloin",
+    0.00593,
+    0.013793,
     1
    ],
    [
@@ -34600,10 +34838,24 @@
     1
    ],
    [
+    "mayrand",
+    "prosciutto",
+    0.0399,
+    0,
+    1
+   ],
+   [
     "provigo",
     "raspberry~framboise",
     0.026471,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "salmon_smoked",
+    0.0436,
+    0.069062,
     1
    ],
    [
@@ -34626,6 +34878,20 @@
     0.07931,
     0,
     0
+   ],
+   [
+    "costco",
+    "seeds~graine_de_sesame",
+    0.005495,
+    0,
+    0
+   ],
+   [
+    "mayrand",
+    "shrimp",
+    0.02204,
+    0.029754,
+    1
    ],
    [
     "provigo",
@@ -34656,10 +34922,52 @@
     1
    ],
    [
+    "mayrand",
+    "swiss~raclette",
+    0.022994,
+    0.04339,
+    1
+   ],
+   [
+    "mayrand",
+    "swiss~raclette",
+    0.039933,
+    0.059939,
+    1
+   ],
+   [
     "provigo",
     "tomato",
     0.006614,
     0,
+    1
+   ],
+   [
+    "mayrand",
+    "trout",
+    0.021362,
+    0.031424,
+    1
+   ],
+   [
+    "mayrand",
+    "veal~veau",
+    0.035251,
+    0.047624,
+    1
+   ],
+   [
+    "mayrand",
+    "white_beans~feve_au_lard",
+    0.009088,
+    0.010488,
+    1
+   ],
+   [
+    "mayrand",
+    "white_beans~legumineuse",
+    0.005402,
+    0.007498,
     1
    ],
    [
@@ -34809,6 +35117,13 @@
     "bacon",
     0.01064,
     0.022163,
+    1
+   ],
+   [
+    "walmart",
+    "bacon",
+    0.010587,
+    0,
     1
    ],
    [
@@ -35099,6 +35414,13 @@
     1
    ],
    [
+    "walmart",
+    "broccoli",
+    0.005886,
+    0,
+    1
+   ],
+   [
     "bonichoix",
     "broth_veg",
     0.00716,
@@ -35127,10 +35449,31 @@
     1
    ],
    [
+    "walmart",
+    "broth_veg",
+    0.002379,
+    0,
+    1
+   ],
+   [
     "superc",
     "brown_sugar",
     0.00279,
     0.00399,
+    1
+   ],
+   [
+    "walmart",
+    "brown_sugar",
+    0.002198,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "brown_sugar",
+    0.00388,
+    0,
     1
    ],
    [
@@ -35159,6 +35502,13 @@
     "buns",
     0.011083,
     0.013865,
+    1
+   ],
+   [
+    "walmart",
+    "buns",
+    0.008292,
+    0,
     1
    ],
    [
@@ -35221,6 +35571,20 @@
     "tradition",
     "cabbage",
     0.002183,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cabbage",
+    0.00216,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cabbage",
+    0.00592,
     0,
     1
    ],
@@ -35449,6 +35813,13 @@
     1
    ],
    [
+    "walmart",
+    "chicken_drumstick",
+    0.005974,
+    0,
+    1
+   ],
+   [
     "metro",
     "chicken_whole",
     0.009899,
@@ -35466,6 +35837,13 @@
     "maxi",
     "chicken_wing",
     0.015168,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chicken_wing",
+    0.012478,
     0,
     1
    ],
@@ -35526,6 +35904,34 @@
     1
    ],
    [
+    "walmart",
+    "chips",
+    0.0145,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.024833,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.029083,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "chips",
+    0.033977,
+    0,
+    1
+   ],
+   [
     "bonichoix",
     "chocolate",
     0.016979,
@@ -35568,6 +35974,13 @@
     1
    ],
    [
+    "walmart",
+    "chocolate",
+    0.072927,
+    0,
+    1
+   ],
+   [
     "adonis",
     "cilantro",
     0.022375,
@@ -35589,6 +36002,13 @@
     1
    ],
    [
+    "walmart",
+    "coconut_milk",
+    0.004845,
+    0,
+    1
+   ],
+   [
     "maxi",
     "coconut_oil",
     0.015196,
@@ -35606,6 +36026,13 @@
     "maxi",
     "coconut",
     0.01275,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "coconut",
+    0.008514,
     0,
     1
    ],
@@ -35645,9 +36072,23 @@
     0
    ],
    [
+    "walmart",
+    "coffee_ground",
+    0.018484,
+    0,
+    1
+   ],
+   [
     "maxi",
     "cornmeal",
     0.003,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "cornmeal",
+    0.00327,
     0,
     1
    ],
@@ -35676,6 +36117,27 @@
     "superc",
     "crackers~craquelin",
     0.008539,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "crackers~craquelin",
+    0.007475,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "crackers~craquelin",
+    0.010962,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "crackers~craquelin",
+    0.0149,
     0,
     1
    ],
@@ -35778,6 +36240,13 @@
     1
    ],
    [
+    "walmart",
+    "dressing",
+    0.007624,
+    0,
+    1
+   ],
+   [
     "metro",
     "duck~magret",
     0.037456,
@@ -35830,6 +36299,13 @@
     "maxi",
     "eggplant",
     0.006614,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "eggplant",
+    0.005445,
     0,
     1
    ],
@@ -35953,6 +36429,13 @@
     1
    ],
    [
+    "walmart",
+    "flour",
+    0.001431,
+    0,
+    1
+   ],
+   [
     "bonichoix",
     "frozen_fruit",
     0.008317,
@@ -36012,6 +36495,13 @@
     "maxi",
     "garlic",
     0.006667,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "ginger",
+    0.005379,
     0,
     1
    ],
@@ -36149,6 +36639,13 @@
     1
    ],
    [
+    "walmart",
+    "halloumi",
+    0.011567,
+    0,
+    1
+   ],
+   [
     "adonis",
     "ham",
     0.0199,
@@ -36257,6 +36754,13 @@
     "maxi",
     "hot_pepper~habanero",
     0.035398,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "hot_sauce~sauce_piquante",
+    0.008874,
     0,
     1
    ],
@@ -36615,6 +37119,13 @@
     "mayo",
     0.006628,
     0.00794,
+    1
+   ],
+   [
+    "walmart",
+    "mayo",
+    0.008576,
+    0,
     1
    ],
    [
@@ -37017,6 +37528,13 @@
     1
    ],
    [
+    "walmart",
+    "orange~clementine",
+    0.005125,
+    0,
+    1
+   ],
+   [
     "adonis",
     "orange~orange",
     0.003667,
@@ -37069,6 +37587,13 @@
     "superc",
     "orange~orange",
     0.002753,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "orange~orange",
+    0.00439,
     0,
     1
    ],
@@ -37255,6 +37780,13 @@
     1
    ],
    [
+    "walmart",
+    "peanut_butter~beurre_arachide",
+    0.00497,
+    0,
+    1
+   ],
+   [
     "iga",
     "peanut_butter~tahini",
     0.01798,
@@ -37279,6 +37811,27 @@
     "superc",
     "peanuts",
     0.01165,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "peanuts",
+    0.003271,
+    0,
+    0
+   ],
+   [
+    "walmart",
+    "peanuts",
+    0.005313,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "peanuts",
+    0.009925,
     0,
     1
    ],
@@ -37535,6 +38088,13 @@
     0
    ],
    [
+    "walmart",
+    "pork_ribs",
+    0.020752,
+    0,
+    0
+   ],
+   [
     "adonis",
     "pork_shoulder",
     0.021153,
@@ -37644,6 +38204,13 @@
     "radish",
     0.00716,
     0.007962,
+    1
+   ],
+   [
+    "walmart",
+    "radish",
+    0.00194,
+    0,
     1
    ],
    [
@@ -37794,6 +38361,20 @@
     1
    ],
    [
+    "walmart",
+    "rice",
+    0.001748,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "rice",
+    0.00263,
+    0,
+    1
+   ],
+   [
     "adonis",
     "ricotta~cottage",
     0.00798,
@@ -37818,6 +38399,13 @@
     "metro",
     "salad_mix",
     0.028099,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "salad_mix",
+    0.005886,
     0,
     1
    ],
@@ -38046,6 +38634,13 @@
     1
    ],
    [
+    "walmart",
+    "shrimp",
+    0.020708,
+    0,
+    1
+   ],
+   [
     "metro",
     "sour_cream",
     0.007347,
@@ -38074,10 +38669,24 @@
     1
    ],
    [
+    "walmart",
+    "soy_sauce",
+    0.009961,
+    0,
+    1
+   ],
+   [
     "iga",
     "spinach~epinard",
     0.035141,
     0.042169,
+    1
+   ],
+   [
+    "walmart",
+    "spinach~epinard",
+    0.010389,
+    0,
     1
    ],
    [
@@ -38092,6 +38701,13 @@
     "spinach~roquette",
     0.035141,
     0.042169,
+    1
+   ],
+   [
+    "walmart",
+    "squash",
+    0.004343,
+    0,
     1
    ],
    [
@@ -38326,6 +38942,13 @@
     1
    ],
    [
+    "walmart",
+    "tortilla~tortilla",
+    0.007,
+    0,
+    1
+   ],
+   [
     "maxi",
     "trout",
     0.021781,
@@ -38427,6 +39050,20 @@
     "tradition",
     "veg_oil",
     0.007457,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "veg_oil",
+    0.008957,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "veg_oil",
+    0.014104,
     0,
     1
    ],
@@ -38599,6 +39236,13 @@
     1
    ],
    [
+    "walmart",
+    "yogurt_greek",
+    0.008675,
+    0,
+    1
+   ],
+   [
     "adonis",
     "yogurt",
     0.0057,
@@ -38686,6 +39330,20 @@
     "metro",
     "yogurt",
     0.00798,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "yogurt",
+    0.00384,
+    0,
+    1
+   ],
+   [
+    "walmart",
+    "yogurt",
+    0.007413,
     0,
     1
    ],
